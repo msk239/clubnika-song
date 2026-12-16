@@ -11,10 +11,10 @@
         "total_videos": 200,
         "shorts_count": 200,
         "horizontal_count": 0,
-        "total_views": 204129,
-        "total_likes": 4223,
-        "shorts_views": 204129,
-        "shorts_likes": 4223,
+        "total_views": 204185,
+        "total_likes": 4241,
+        "shorts_views": 204185,
+        "shorts_likes": 4241,
         "horizontal_views": 0,
         "horizontal_likes": 0
       },
@@ -85,8 +85,8 @@
           "type": "shorts",
           "duration_sec": 30,
           "published_at": "2026-09-08T01:00:03Z",
-          "views": 2036,
-          "likes": 59,
+          "views": 2039,
+          "likes": 60,
           "url": "https://www.youtube.com/shorts/rwRHUQdAKAU"
         },
         {
@@ -125,7 +125,7 @@
           "type": "shorts",
           "duration_sec": 38,
           "published_at": "2026-11-03T01:00:13Z",
-          "views": 1953,
+          "views": 1965,
           "likes": 49,
           "url": "https://www.youtube.com/shorts/ivtfu0u_hVw"
         },
@@ -225,7 +225,7 @@
           "type": "shorts",
           "duration_sec": 36,
           "published_at": "2026-09-25T01:00:08Z",
-          "views": 1537,
+          "views": 1536,
           "likes": 51,
           "url": "https://www.youtube.com/shorts/KJ91E-K9OwA"
         },
@@ -235,7 +235,7 @@
           "type": "shorts",
           "duration_sec": 36,
           "published_at": "2026-08-25T01:00:33Z",
-          "views": 1529,
+          "views": 1530,
           "likes": 44,
           "url": "https://www.youtube.com/shorts/fw0m6ixvSDU"
         },
@@ -295,8 +295,8 @@
           "type": "shorts",
           "duration_sec": 43,
           "published_at": "2026-11-20T17:56:36Z",
-          "views": 1422,
-          "likes": 36,
+          "views": 1423,
+          "likes": 37,
           "url": "https://www.youtube.com/shorts/3yM7ocAJLvg"
         },
         {
@@ -455,7 +455,7 @@
           "type": "shorts",
           "duration_sec": 50,
           "published_at": "2026-11-06T01:00:21Z",
-          "views": 1299,
+          "views": 1300,
           "likes": 29,
           "url": "https://www.youtube.com/shorts/lPeCfkkb9t4"
         },
@@ -475,7 +475,7 @@
           "type": "shorts",
           "duration_sec": 31,
           "published_at": "2026-09-29T01:00:10Z",
-          "views": 1295,
+          "views": 1296,
           "likes": 43,
           "url": "https://www.youtube.com/shorts/4c5LG1IZhkE"
         },
@@ -755,8 +755,8 @@
           "type": "shorts",
           "duration_sec": 10,
           "published_at": "2026-11-28T06:01:52Z",
-          "views": 1157,
-          "likes": 15,
+          "views": 1163,
+          "likes": 17,
           "url": "https://www.youtube.com/shorts/vsc2DeiW1l8"
         },
         {
@@ -1615,8 +1615,8 @@
           "type": "shorts",
           "duration_sec": 10,
           "published_at": "2026-12-01T04:16:39Z",
-          "views": 709,
-          "likes": 2,
+          "views": 710,
+          "likes": 3,
           "url": "https://www.youtube.com/shorts/K1Kl_Dix4UY"
         },
         {
@@ -1635,7 +1635,7 @@
           "type": "shorts",
           "duration_sec": 17,
           "published_at": "2026-10-10T06:50:27Z",
-          "views": 580,
+          "views": 581,
           "likes": 14,
           "url": "https://www.youtube.com/shorts/7_lcETNa8Zs"
         },
@@ -1685,7 +1685,7 @@
           "type": "shorts",
           "duration_sec": 10,
           "published_at": "2026-11-27T17:45:40Z",
-          "views": 419,
+          "views": 420,
           "likes": 5,
           "url": "https://www.youtube.com/shorts/qKJvRpqXcd4"
         },
@@ -1705,8 +1705,8 @@
           "type": "shorts",
           "duration_sec": 10,
           "published_at": "2026-11-27T17:46:47Z",
-          "views": 326,
-          "likes": 3,
+          "views": 332,
+          "likes": 7,
           "url": "https://www.youtube.com/shorts/dsPcjtKDvVI"
         },
         {
@@ -1736,7 +1736,7 @@
           "duration_sec": 15,
           "published_at": "2026-09-30T18:41:18Z",
           "views": 150,
-          "likes": 16,
+          "likes": 17,
           "url": "https://www.youtube.com/shorts/sxAe15XTzTY"
         },
         {
@@ -1766,7 +1766,7 @@
           "duration_sec": 26,
           "published_at": "2026-12-05T05:13:52Z",
           "views": 121,
-          "likes": 13,
+          "likes": 14,
           "url": "https://www.youtube.com/shorts/-mEY-oSHYQY"
         },
         {
@@ -1805,7 +1805,7 @@
           "type": "shorts",
           "duration_sec": 39,
           "published_at": "2026-12-12T01:00:01Z",
-          "views": 81,
+          "views": 82,
           "likes": 6,
           "url": "https://www.youtube.com/shorts/P-0uA3l_37s"
         },
@@ -1825,8 +1825,8 @@
           "type": "shorts",
           "duration_sec": 34,
           "published_at": "2026-12-15T01:00:27Z",
-          "views": 61,
-          "likes": 2,
+          "views": 64,
+          "likes": 3,
           "url": "https://www.youtube.com/shorts/kOzASuf24r4"
         },
         {
@@ -1840,6 +1840,16 @@
           "url": "https://www.youtube.com/shorts/rMzEC7UNSwI"
         },
         {
+          "id": "EWOiO7CeqOs",
+          "title": "Ника Моисеева - Окаянная @nikamoiseeva",
+          "type": "shorts",
+          "duration_sec": 26,
+          "published_at": "2026-12-10T01:00:23Z",
+          "views": 52,
+          "likes": 6,
+          "url": "https://www.youtube.com/shorts/EWOiO7CeqOs"
+        },
+        {
           "id": "G7CKdwxHdws",
           "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
           "type": "shorts",
@@ -1850,23 +1860,13 @@
           "url": "https://www.youtube.com/shorts/G7CKdwxHdws"
         },
         {
-          "id": "EWOiO7CeqOs",
-          "title": "Ника Моисеева - Окаянная @nikamoiseeva",
-          "type": "shorts",
-          "duration_sec": 26,
-          "published_at": "2026-12-10T01:00:23Z",
-          "views": 51,
-          "likes": 6,
-          "url": "https://www.youtube.com/shorts/EWOiO7CeqOs"
-        },
-        {
           "id": "H39BHXhEDy0",
           "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
           "type": "shorts",
           "duration_sec": 26,
           "published_at": "2026-12-06T01:00:33Z",
-          "views": 51,
-          "likes": 11,
+          "views": 52,
+          "likes": 12,
           "url": "https://www.youtube.com/shorts/H39BHXhEDy0"
         },
         {
@@ -1880,6 +1880,16 @@
           "url": "https://www.youtube.com/shorts/zRpgbUfLzu8"
         },
         {
+          "id": "ySg4ufgLuNs",
+          "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+          "type": "shorts",
+          "duration_sec": 26,
+          "published_at": "2026-12-11T01:00:04Z",
+          "views": 47,
+          "likes": 7,
+          "url": "https://www.youtube.com/shorts/ySg4ufgLuNs"
+        },
+        {
           "id": "p-pIrsS31qQ",
           "title": "Ника Моисеева - Парень удалой @nikamoiseeva  #никамоисеева #ника #пареньудалой #авторскаяпесня",
           "type": "shorts",
@@ -1888,16 +1898,6 @@
           "views": 46,
           "likes": 4,
           "url": "https://www.youtube.com/shorts/p-pIrsS31qQ"
-        },
-        {
-          "id": "ySg4ufgLuNs",
-          "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
-          "type": "shorts",
-          "duration_sec": 26,
-          "published_at": "2026-12-11T01:00:04Z",
-          "views": 44,
-          "likes": 6,
-          "url": "https://www.youtube.com/shorts/ySg4ufgLuNs"
         },
         {
           "id": "sA4bmLI5fzg",
@@ -1940,14 +1940,14 @@
           "url": "https://www.youtube.com/shorts/76hdp1wBq20"
         },
         {
-          "id": "pIL7jlHpAGE",
+          "id": "mIw7AOLz9rQ",
           "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
           "type": "shorts",
-          "duration_sec": 36,
-          "published_at": "2026-12-14T01:00:10Z",
+          "duration_sec": 26,
+          "published_at": "2026-12-04T06:02:10Z",
           "views": 32,
-          "likes": 5,
-          "url": "https://www.youtube.com/shorts/pIL7jlHpAGE"
+          "likes": 4,
+          "url": "https://www.youtube.com/shorts/mIw7AOLz9rQ"
         },
         {
           "id": "1BlbIyd_8aU",
@@ -1960,14 +1960,14 @@
           "url": "https://www.youtube.com/shorts/1BlbIyd_8aU"
         },
         {
-          "id": "mIw7AOLz9rQ",
+          "id": "pIL7jlHpAGE",
           "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
           "type": "shorts",
-          "duration_sec": 26,
-          "published_at": "2026-12-04T06:02:10Z",
-          "views": 31,
-          "likes": 4,
-          "url": "https://www.youtube.com/shorts/mIw7AOLz9rQ"
+          "duration_sec": 36,
+          "published_at": "2026-12-14T01:00:10Z",
+          "views": 30,
+          "likes": 5,
+          "url": "https://www.youtube.com/shorts/pIL7jlHpAGE"
         },
         {
           "id": "adWwc84SnTY",
@@ -1995,9 +1995,19 @@
           "type": "shorts",
           "duration_sec": 26,
           "published_at": "2026-12-08T08:53:08Z",
-          "views": 20,
+          "views": 21,
           "likes": 7,
           "url": "https://www.youtube.com/shorts/P-odv8iV8X0"
+        },
+        {
+          "id": "rMb9IG6DL8Q",
+          "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+          "type": "shorts",
+          "duration_sec": 36,
+          "published_at": "2026-12-16T01:00:34Z",
+          "views": 17,
+          "likes": 4,
+          "url": "https://www.youtube.com/shorts/rMb9IG6DL8Q"
         },
         {
           "id": "VU0rCt6xoNY",
@@ -2008,16 +2018,6 @@
           "views": 17,
           "likes": 5,
           "url": "https://www.youtube.com/shorts/VU0rCt6xoNY"
-        },
-        {
-          "id": "rMb9IG6DL8Q",
-          "title": "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
-          "type": "shorts",
-          "duration_sec": 36,
-          "published_at": "2026-12-16T01:00:34Z",
-          "views": 3,
-          "likes": 0,
-          "url": "https://www.youtube.com/shorts/rMb9IG6DL8Q"
         }
       ]
     },
@@ -2032,10 +2032,10 @@
         "total_videos": 200,
         "shorts_count": 200,
         "horizontal_count": 0,
-        "total_views": 174929,
-        "total_likes": 3500,
-        "shorts_views": 174929,
-        "shorts_likes": 3500,
+        "total_views": 174977,
+        "total_likes": 3509,
+        "shorts_views": 174977,
+        "shorts_likes": 3509,
         "horizontal_views": 0,
         "horizontal_likes": 0
       },
@@ -2046,8 +2046,8 @@
           "type": "shorts",
           "duration_sec": 44,
           "published_at": "2026-11-25T17:16:19Z",
-          "views": 27166,
-          "likes": 646,
+          "views": 27380,
+          "likes": 652,
           "url": "https://www.youtube.com/shorts/PAh0UQ_GmjA"
         },
         {
@@ -2056,7 +2056,7 @@
           "type": "shorts",
           "duration_sec": 46,
           "published_at": "2026-11-23T17:11:52Z",
-          "views": 5646,
+          "views": 5649,
           "likes": 193,
           "url": "https://www.youtube.com/shorts/QzWqopDLbGQ"
         },
@@ -2066,7 +2066,7 @@
           "type": "shorts",
           "duration_sec": 41,
           "published_at": "2026-10-02T17:30:11Z",
-          "views": 4646,
+          "views": 4647,
           "likes": 88,
           "url": "https://www.youtube.com/shorts/knoC_ciBq-0"
         },
@@ -2076,8 +2076,8 @@
           "type": "shorts",
           "duration_sec": 55,
           "published_at": "2026-12-10T13:41:09Z",
-          "views": 3173,
-          "likes": 103,
+          "views": 3180,
+          "likes": 104,
           "url": "https://www.youtube.com/shorts/1HYFFGswzQM"
         },
         {
@@ -2156,7 +2156,7 @@
           "type": "shorts",
           "duration_sec": 43,
           "published_at": "2026-11-20T18:42:33Z",
-          "views": 1524,
+          "views": 1525,
           "likes": 28,
           "url": "https://www.youtube.com/shorts/PRQpza-eQ6M"
         },
@@ -2431,6 +2431,16 @@
           "url": "https://www.youtube.com/shorts/EG45U1wTxP0"
         },
         {
+          "id": "SHiKhohOSvo",
+          "title": "@nikamoiseeva #никамоисеева #окаянная #перекус #food",
+          "type": "shorts",
+          "duration_sec": 26,
+          "published_at": "2026-12-10T05:40:01Z",
+          "views": 1243,
+          "likes": 14,
+          "url": "https://www.youtube.com/shorts/SHiKhohOSvo"
+        },
+        {
           "id": "rj_4lcPkOnU",
           "title": "@nikamoiseeva #никамоисеева #пареньудалой",
           "type": "shorts",
@@ -2439,16 +2449,6 @@
           "views": 1242,
           "likes": 12,
           "url": "https://www.youtube.com/shorts/rj_4lcPkOnU"
-        },
-        {
-          "id": "SHiKhohOSvo",
-          "title": "@nikamoiseeva #никамоисеева #окаянная #перекус #food",
-          "type": "shorts",
-          "duration_sec": 26,
-          "published_at": "2026-12-10T05:40:01Z",
-          "views": 1241,
-          "likes": 13,
-          "url": "https://www.youtube.com/shorts/SHiKhohOSvo"
         },
         {
           "id": "I_CGORxAlkI",
@@ -2916,8 +2916,8 @@
           "type": "shorts",
           "duration_sec": 26,
           "published_at": "2026-12-10T16:07:22Z",
-          "views": 864,
-          "likes": 18,
+          "views": 869,
+          "likes": 19,
           "url": "https://www.youtube.com/shorts/al45cS7y1e0"
         },
         {
@@ -3441,6 +3441,16 @@
           "url": "https://www.youtube.com/shorts/beyApggf0hE"
         },
         {
+          "id": "iSyxJl_SdYg",
+          "title": "@nikamoiseeva #никамоисеева #окаянная #food",
+          "type": "shorts",
+          "duration_sec": 26,
+          "published_at": "2026-12-10T08:04:30Z",
+          "views": 217,
+          "likes": 6,
+          "url": "https://www.youtube.com/shorts/iSyxJl_SdYg"
+        },
+        {
           "id": "C4e8xCurkvw",
           "title": "@nikamoiseeva #никамоисеева #казачка",
           "type": "shorts",
@@ -3451,16 +3461,6 @@
           "url": "https://www.youtube.com/shorts/C4e8xCurkvw"
         },
         {
-          "id": "iSyxJl_SdYg",
-          "title": "@nikamoiseeva #никамоисеева #окаянная #food",
-          "type": "shorts",
-          "duration_sec": 26,
-          "published_at": "2026-12-10T08:04:30Z",
-          "views": 216,
-          "likes": 6,
-          "url": "https://www.youtube.com/shorts/iSyxJl_SdYg"
-        },
-        {
           "id": "Vyr_cmnCNbo",
           "title": "@nikamoiseeva #никамоисеева #пареньудалой #авторскаяпесня #brekfast #cats",
           "type": "shorts",
@@ -3469,16 +3469,6 @@
           "views": 209,
           "likes": 5,
           "url": "https://www.youtube.com/shorts/Vyr_cmnCNbo"
-        },
-        {
-          "id": "OSxBcbjGUec",
-          "title": "@nikamoiseeva #никамоисеева #казачка #рекомендации #кухня",
-          "type": "shorts",
-          "duration_sec": 12,
-          "published_at": "2026-07-27T07:48:48Z",
-          "views": 195,
-          "likes": 6,
-          "url": "https://www.youtube.com/shorts/OSxBcbjGUec"
         },
         {
           "id": "ooa6Iq5iEzg",
@@ -3571,6 +3561,16 @@
           "url": "https://www.youtube.com/shorts/uEWlSqPDbU0"
         },
         {
+          "id": "hXb62TxaTP0",
+          "title": "@nikamoiseeva #никамоисеева #окаянная",
+          "type": "shorts",
+          "duration_sec": 36,
+          "published_at": "2026-12-15T18:18:27Z",
+          "views": 158,
+          "likes": 4,
+          "url": "https://www.youtube.com/shorts/hXb62TxaTP0"
+        },
+        {
           "id": "q_cEnVyXdLE",
           "title": "@nikamoiseeva #никамоисеева #окаянная",
           "type": "shorts",
@@ -3579,16 +3579,6 @@
           "views": 156,
           "likes": 6,
           "url": "https://www.youtube.com/shorts/q_cEnVyXdLE"
-        },
-        {
-          "id": "hXb62TxaTP0",
-          "title": "@nikamoiseeva #никамоисеева #окаянная",
-          "type": "shorts",
-          "duration_sec": 36,
-          "published_at": "2026-12-15T18:18:27Z",
-          "views": 155,
-          "likes": 1,
-          "url": "https://www.youtube.com/shorts/hXb62TxaTP0"
         },
         {
           "id": "VzXtCPxK414",
@@ -3781,6 +3771,16 @@
           "url": "https://www.youtube.com/shorts/_7Kh9cJ8OWM"
         },
         {
+          "id": "ORmwfbpBgPs",
+          "title": "11 בדצמבר 2026",
+          "type": "shorts",
+          "duration_sec": 10,
+          "published_at": "2026-12-11T18:36:57Z",
+          "views": 81,
+          "likes": 2,
+          "url": "https://www.youtube.com/shorts/ORmwfbpBgPs"
+        },
+        {
           "id": "2A7aI0sV3yo",
           "title": "@nikamoiseeva #никамоисеева #пареньудалой",
           "type": "shorts",
@@ -3789,16 +3789,6 @@
           "views": 80,
           "likes": 11,
           "url": "https://www.youtube.com/shorts/2A7aI0sV3yo"
-        },
-        {
-          "id": "ORmwfbpBgPs",
-          "title": "11 בדצמבר 2026",
-          "type": "shorts",
-          "duration_sec": 10,
-          "published_at": "2026-12-11T18:36:57Z",
-          "views": 79,
-          "likes": 2,
-          "url": "https://www.youtube.com/shorts/ORmwfbpBgPs"
         },
         {
           "id": "dseGrrgDzyI",
@@ -4039,6 +4029,16 @@
           "views": 7,
           "likes": 2,
           "url": "https://www.youtube.com/shorts/BiOyNR7eo9A"
+        },
+        {
+          "id": "Gr22uSyN5co",
+          "title": "@nikamoiseeva #никамоисеева #окаянная #athens #greece",
+          "type": "shorts",
+          "duration_sec": 36,
+          "published_at": "2026-12-16T14:59:23Z",
+          "views": 4,
+          "likes": 3,
+          "url": "https://www.youtube.com/shorts/Gr22uSyN5co"
         }
       ]
     },
@@ -4053,11 +4053,11 @@
         "total_videos": 200,
         "shorts_count": 199,
         "horizontal_count": 1,
-        "total_views": 156271,
-        "total_likes": 2635,
-        "shorts_views": 156216,
-        "shorts_likes": 2623,
-        "horizontal_views": 55,
+        "total_views": 156376,
+        "total_likes": 2567,
+        "shorts_views": 156320,
+        "shorts_likes": 2555,
+        "horizontal_views": 56,
         "horizontal_likes": 12
       },
       "videos": [
@@ -4068,7 +4068,7 @@
           "duration_sec": 28,
           "published_at": "2026-08-31T22:36:36Z",
           "views": 4339,
-          "likes": 27,
+          "likes": 26,
           "url": "https://www.youtube.com/shorts/BtIXuNMqL0c"
         },
         {
@@ -4078,7 +4078,7 @@
           "duration_sec": 29,
           "published_at": "2026-09-20T21:59:14Z",
           "views": 3368,
-          "likes": 39,
+          "likes": 38,
           "url": "https://www.youtube.com/shorts/eWR4zmSl4m0"
         },
         {
@@ -4097,7 +4097,7 @@
           "type": "shorts",
           "duration_sec": 31,
           "published_at": "2026-09-14T21:59:31Z",
-          "views": 1760,
+          "views": 1761,
           "likes": 22,
           "url": "https://www.youtube.com/shorts/YUL7NFEgUX4"
         },
@@ -4107,8 +4107,8 @@
           "type": "shorts",
           "duration_sec": 45,
           "published_at": "2026-10-10T23:24:23Z",
-          "views": 1588,
-          "likes": 18,
+          "views": 1590,
+          "likes": 17,
           "url": "https://www.youtube.com/shorts/WFtXgmZyuww"
         },
         {
@@ -4118,7 +4118,7 @@
           "duration_sec": 26,
           "published_at": "2026-08-25T08:29:05Z",
           "views": 1576,
-          "likes": 15,
+          "likes": 14,
           "url": "https://www.youtube.com/shorts/wpOFmfppsx8"
         },
         {
@@ -4128,7 +4128,7 @@
           "duration_sec": 36,
           "published_at": "2026-09-16T21:32:37Z",
           "views": 1548,
-          "likes": 10,
+          "likes": 9,
           "url": "https://www.youtube.com/shorts/MhIcWxFnqNk"
         },
         {
@@ -4138,7 +4138,7 @@
           "duration_sec": 17,
           "published_at": "2026-11-04T20:00:50Z",
           "views": 1490,
-          "likes": 21,
+          "likes": 20,
           "url": "https://www.youtube.com/shorts/Txbbzk0pY7A"
         },
         {
@@ -4148,7 +4148,7 @@
           "duration_sec": 38,
           "published_at": "2026-09-20T20:21:31Z",
           "views": 1483,
-          "likes": 12,
+          "likes": 11,
           "url": "https://www.youtube.com/shorts/NkXaOpnXNF0"
         },
         {
@@ -4167,8 +4167,8 @@
           "type": "shorts",
           "duration_sec": 22,
           "published_at": "2026-10-10T20:28:05Z",
-          "views": 1445,
-          "likes": 11,
+          "views": 1446,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/q1OFzmPuCn0"
         },
         {
@@ -4187,8 +4187,8 @@
           "type": "shorts",
           "duration_sec": 25,
           "published_at": "2026-11-28T22:24:09Z",
-          "views": 1411,
-          "likes": 30,
+          "views": 1417,
+          "likes": 31,
           "url": "https://www.youtube.com/shorts/7yJLcXg23dI"
         },
         {
@@ -4198,7 +4198,7 @@
           "duration_sec": 55,
           "published_at": "2026-11-01T20:25:57Z",
           "views": 1389,
-          "likes": 35,
+          "likes": 34,
           "url": "https://www.youtube.com/shorts/l_oVSgXUbZY"
         },
         {
@@ -4218,7 +4218,7 @@
           "duration_sec": 58,
           "published_at": "2026-09-16T22:54:54Z",
           "views": 1381,
-          "likes": 11,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/4wLEiTkumeI"
         },
         {
@@ -4267,7 +4267,7 @@
           "type": "shorts",
           "duration_sec": 39,
           "published_at": "2026-10-02T22:54:23Z",
-          "views": 1324,
+          "views": 1325,
           "likes": 12,
           "url": "https://www.youtube.com/shorts/e1-0HXBFLAE"
         },
@@ -4288,7 +4288,7 @@
           "duration_sec": 57,
           "published_at": "2026-09-06T14:33:06Z",
           "views": 1318,
-          "likes": 28,
+          "likes": 27,
           "url": "https://www.youtube.com/shorts/GKF_r3_rzhw"
         },
         {
@@ -4298,7 +4298,7 @@
           "duration_sec": 17,
           "published_at": "2026-10-07T22:12:24Z",
           "views": 1307,
-          "likes": 17,
+          "likes": 16,
           "url": "https://www.youtube.com/shorts/mB8NQe2P-Bo"
         },
         {
@@ -4318,7 +4318,7 @@
           "duration_sec": 53,
           "published_at": "2026-10-21T21:51:36Z",
           "views": 1305,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/ONS3HUGGg50"
         },
         {
@@ -4328,7 +4328,7 @@
           "duration_sec": 59,
           "published_at": "2026-09-24T10:25:53Z",
           "views": 1297,
-          "likes": 56,
+          "likes": 55,
           "url": "https://www.youtube.com/shorts/oa5yUHs5p9o"
         },
         {
@@ -4348,7 +4348,7 @@
           "duration_sec": 49,
           "published_at": "2026-10-19T21:56:25Z",
           "views": 1265,
-          "likes": 32,
+          "likes": 31,
           "url": "https://www.youtube.com/shorts/D0uhbg9WTF0"
         },
         {
@@ -4358,7 +4358,7 @@
           "duration_sec": 33,
           "published_at": "2026-09-05T13:01:55Z",
           "views": 1263,
-          "likes": 25,
+          "likes": 24,
           "url": "https://www.youtube.com/shorts/dmasBsULdEM"
         },
         {
@@ -4378,7 +4378,7 @@
           "duration_sec": 28,
           "published_at": "2026-08-19T19:33:45Z",
           "views": 1249,
-          "likes": 9,
+          "likes": 8,
           "url": "https://www.youtube.com/shorts/TCld4Q5sjPU"
         },
         {
@@ -4387,8 +4387,8 @@
           "type": "shorts",
           "duration_sec": 22,
           "published_at": "2026-11-07T11:18:10Z",
-          "views": 1246,
-          "likes": 14,
+          "views": 1247,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/vUtmNSEuNAw"
         },
         {
@@ -4398,7 +4398,7 @@
           "duration_sec": 42,
           "published_at": "2026-10-07T21:37:13Z",
           "views": 1246,
-          "likes": 21,
+          "likes": 20,
           "url": "https://www.youtube.com/shorts/81Kz09yf7m4"
         },
         {
@@ -4408,7 +4408,7 @@
           "duration_sec": 43,
           "published_at": "2026-08-18T20:43:04Z",
           "views": 1246,
-          "likes": 23,
+          "likes": 22,
           "url": "https://www.youtube.com/shorts/EzqkHBap1xE"
         },
         {
@@ -4427,7 +4427,7 @@
           "type": "shorts",
           "duration_sec": 31,
           "published_at": "2026-08-30T11:17:09Z",
-          "views": 1241,
+          "views": 1242,
           "likes": 30,
           "url": "https://www.youtube.com/shorts/9Xyzga3cYLI"
         },
@@ -4457,7 +4457,7 @@
           "type": "shorts",
           "duration_sec": 58,
           "published_at": "2026-11-26T22:03:43Z",
-          "views": 1231,
+          "views": 1232,
           "likes": 24,
           "url": "https://www.youtube.com/shorts/WMRNbvj0upM"
         },
@@ -4468,7 +4468,7 @@
           "duration_sec": 56,
           "published_at": "2026-10-12T20:26:48Z",
           "views": 1227,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/75Fynnjzdu8"
         },
         {
@@ -4488,7 +4488,7 @@
           "duration_sec": 53,
           "published_at": "2026-10-12T22:09:02Z",
           "views": 1226,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/cCtitr4QlG4"
         },
         {
@@ -4498,7 +4498,7 @@
           "duration_sec": 61,
           "published_at": "2026-08-26T20:36:33Z",
           "views": 1215,
-          "likes": 17,
+          "likes": 16,
           "url": "https://www.youtube.com/shorts/eQp_886ZfWU"
         },
         {
@@ -4518,7 +4518,7 @@
           "duration_sec": 25,
           "published_at": "2026-11-04T19:05:22Z",
           "views": 1198,
-          "likes": 18,
+          "likes": 17,
           "url": "https://www.youtube.com/shorts/BlD_LxVjOWc"
         },
         {
@@ -4538,7 +4538,7 @@
           "duration_sec": 46,
           "published_at": "2026-10-08T20:09:52Z",
           "views": 1185,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/6QQ5IBFG6mU"
         },
         {
@@ -4578,7 +4578,7 @@
           "duration_sec": 23,
           "published_at": "2026-10-17T12:11:58Z",
           "views": 1171,
-          "likes": 23,
+          "likes": 22,
           "url": "https://www.youtube.com/shorts/23mLPmhw49Q"
         },
         {
@@ -4588,7 +4588,7 @@
           "duration_sec": 52,
           "published_at": "2026-10-30T09:47:22Z",
           "views": 1166,
-          "likes": 10,
+          "likes": 9,
           "url": "https://www.youtube.com/shorts/-dmObDMPf3s"
         },
         {
@@ -4618,7 +4618,7 @@
           "duration_sec": 43,
           "published_at": "2026-08-21T20:52:32Z",
           "views": 1162,
-          "likes": 24,
+          "likes": 23,
           "url": "https://www.youtube.com/shorts/cDY5Gl_jgl0"
         },
         {
@@ -4638,7 +4638,7 @@
           "duration_sec": 27,
           "published_at": "2026-08-21T10:50:21Z",
           "views": 1150,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/RN_IcZ5UYgw"
         },
         {
@@ -4668,7 +4668,7 @@
           "duration_sec": 18,
           "published_at": "2026-10-05T18:30:26Z",
           "views": 1126,
-          "likes": 12,
+          "likes": 11,
           "url": "https://www.youtube.com/shorts/O5nR5ztHYAs"
         },
         {
@@ -4678,7 +4678,7 @@
           "duration_sec": 61,
           "published_at": "2026-09-06T21:25:47Z",
           "views": 1125,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/KEIfbVvPEdo"
         },
         {
@@ -4708,7 +4708,7 @@
           "duration_sec": 28,
           "published_at": "2026-10-15T21:55:40Z",
           "views": 1109,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/61b3Xij8Gz0"
         },
         {
@@ -4718,7 +4718,7 @@
           "duration_sec": 45,
           "published_at": "2026-10-04T23:04:24Z",
           "views": 1107,
-          "likes": 24,
+          "likes": 23,
           "url": "https://www.youtube.com/shorts/Y_HH97K7T_s"
         },
         {
@@ -4738,7 +4738,7 @@
           "duration_sec": 31,
           "published_at": "2026-09-07T18:53:04Z",
           "views": 1106,
-          "likes": 10,
+          "likes": 9,
           "url": "https://www.youtube.com/shorts/SDR5oidZAd0"
         },
         {
@@ -4768,7 +4768,7 @@
           "duration_sec": 60,
           "published_at": "2026-08-25T14:09:11Z",
           "views": 1075,
-          "likes": 63,
+          "likes": 62,
           "url": "https://www.youtube.com/shorts/W8ZiE7v3Zkg"
         },
         {
@@ -4778,7 +4778,7 @@
           "duration_sec": 17,
           "published_at": "2026-10-14T22:15:12Z",
           "views": 1070,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/FSoPP1158Ug"
         },
         {
@@ -4808,7 +4808,7 @@
           "duration_sec": 25,
           "published_at": "2026-10-14T19:56:08Z",
           "views": 1059,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/ywu6l_3fSjs"
         },
         {
@@ -4828,7 +4828,7 @@
           "duration_sec": 25,
           "published_at": "2026-10-15T20:45:58Z",
           "views": 1056,
-          "likes": 11,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/4jtBUasaIdg"
         },
         {
@@ -4858,7 +4858,7 @@
           "duration_sec": 25,
           "published_at": "2026-10-14T20:46:13Z",
           "views": 1053,
-          "likes": 10,
+          "likes": 9,
           "url": "https://www.youtube.com/shorts/TjPeciKSu7A"
         },
         {
@@ -4878,7 +4878,7 @@
           "duration_sec": 61,
           "published_at": "2026-11-15T23:48:06Z",
           "views": 1035,
-          "likes": 20,
+          "likes": 19,
           "url": "https://www.youtube.com/shorts/MGbOS0ta8S8"
         },
         {
@@ -4888,7 +4888,7 @@
           "duration_sec": 41,
           "published_at": "2026-11-08T20:08:31Z",
           "views": 1031,
-          "likes": 22,
+          "likes": 21,
           "url": "https://www.youtube.com/shorts/dWU2GDHKqnc"
         },
         {
@@ -4928,7 +4928,7 @@
           "duration_sec": 58,
           "published_at": "2026-11-10T21:52:41Z",
           "views": 1025,
-          "likes": 19,
+          "likes": 18,
           "url": "https://www.youtube.com/shorts/4tfZBt8WILI"
         },
         {
@@ -4958,7 +4958,7 @@
           "duration_sec": 60,
           "published_at": "2026-09-07T19:43:09Z",
           "views": 1021,
-          "likes": 17,
+          "likes": 16,
           "url": "https://www.youtube.com/shorts/aS8Nz0nS4lc"
         },
         {
@@ -4968,7 +4968,7 @@
           "duration_sec": 25,
           "published_at": "2026-11-01T20:31:29Z",
           "views": 1018,
-          "likes": 16,
+          "likes": 15,
           "url": "https://www.youtube.com/shorts/VKvgd26XXEM"
         },
         {
@@ -5028,7 +5028,7 @@
           "duration_sec": 31,
           "published_at": "2026-08-25T21:21:33Z",
           "views": 991,
-          "likes": 31,
+          "likes": 30,
           "url": "https://www.youtube.com/shorts/fldO71HuBts"
         },
         {
@@ -5038,7 +5038,7 @@
           "duration_sec": 57,
           "published_at": "2026-10-08T17:47:58Z",
           "views": 981,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/yg8QCpCbuXQ"
         },
         {
@@ -5048,7 +5048,7 @@
           "duration_sec": 27,
           "published_at": "2026-08-27T15:28:32Z",
           "views": 977,
-          "likes": 12,
+          "likes": 11,
           "url": "https://www.youtube.com/shorts/eEVZDcP4fAk"
         },
         {
@@ -5058,7 +5058,7 @@
           "duration_sec": 39,
           "published_at": "2026-09-18T22:14:20Z",
           "views": 964,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/zyPBckI8FGY"
         },
         {
@@ -5078,7 +5078,7 @@
           "duration_sec": 26,
           "published_at": "2026-08-26T21:44:13Z",
           "views": 940,
-          "likes": 11,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/NIfIVeeK2Ak"
         },
         {
@@ -5118,7 +5118,7 @@
           "duration_sec": 37,
           "published_at": "2026-08-03T19:55:39Z",
           "views": 853,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/kBLj0FKA1Pw"
         },
         {
@@ -5128,7 +5128,7 @@
           "duration_sec": 57,
           "published_at": "2026-10-16T22:53:31Z",
           "views": 849,
-          "likes": 16,
+          "likes": 15,
           "url": "https://www.youtube.com/shorts/skkzPhrtOGk"
         },
         {
@@ -5148,7 +5148,7 @@
           "duration_sec": 45,
           "published_at": "2026-08-05T20:30:40Z",
           "views": 798,
-          "likes": 16,
+          "likes": 15,
           "url": "https://www.youtube.com/shorts/3GJIHqLcngE"
         },
         {
@@ -5168,7 +5168,7 @@
           "duration_sec": 40,
           "published_at": "2026-11-09T20:45:44Z",
           "views": 777,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/dR8An4KWR6E"
         },
         {
@@ -5198,7 +5198,7 @@
           "duration_sec": 57,
           "published_at": "2026-11-14T23:07:54Z",
           "views": 718,
-          "likes": 15,
+          "likes": 14,
           "url": "https://www.youtube.com/shorts/FR_eFpPlTTA"
         },
         {
@@ -5208,7 +5208,7 @@
           "duration_sec": 60,
           "published_at": "2026-09-25T13:50:28Z",
           "views": 718,
-          "likes": 11,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/VFx2-CrNEAw"
         },
         {
@@ -5217,7 +5217,7 @@
           "type": "shorts",
           "duration_sec": 61,
           "published_at": "2026-09-25T21:41:56Z",
-          "views": 669,
+          "views": 670,
           "likes": 30,
           "url": "https://www.youtube.com/shorts/HNsCpp2_i6o"
         },
@@ -5228,7 +5228,7 @@
           "duration_sec": 57,
           "published_at": "2026-10-04T22:08:46Z",
           "views": 661,
-          "likes": 9,
+          "likes": 8,
           "url": "https://www.youtube.com/shorts/0KK-sQ-FI_E"
         },
         {
@@ -5248,7 +5248,7 @@
           "duration_sec": 60,
           "published_at": "2026-08-18T22:04:35Z",
           "views": 630,
-          "likes": 26,
+          "likes": 25,
           "url": "https://www.youtube.com/shorts/cH4XU2MM3Pc"
         },
         {
@@ -5268,7 +5268,7 @@
           "duration_sec": 60,
           "published_at": "2026-08-03T15:40:54Z",
           "views": 586,
-          "likes": 16,
+          "likes": 15,
           "url": "https://www.youtube.com/shorts/r2YxNmTsRUo"
         },
         {
@@ -5278,7 +5278,7 @@
           "duration_sec": 45,
           "published_at": "2026-10-05T12:48:16Z",
           "views": 581,
-          "likes": 9,
+          "likes": 8,
           "url": "https://www.youtube.com/shorts/3692oviLiTw"
         },
         {
@@ -5288,7 +5288,7 @@
           "duration_sec": 52,
           "published_at": "2026-10-21T17:57:08Z",
           "views": 556,
-          "likes": 15,
+          "likes": 14,
           "url": "https://www.youtube.com/shorts/z4YVTMblmfk"
         },
         {
@@ -5298,7 +5298,7 @@
           "duration_sec": 50,
           "published_at": "2026-08-23T17:09:59Z",
           "views": 556,
-          "likes": 11,
+          "likes": 10,
           "url": "https://www.youtube.com/shorts/Rcr6OwSJVX0"
         },
         {
@@ -5308,7 +5308,7 @@
           "duration_sec": 60,
           "published_at": "2026-08-03T13:46:44Z",
           "views": 542,
-          "likes": 14,
+          "likes": 13,
           "url": "https://www.youtube.com/shorts/EHNv9XXGBMk"
         },
         {
@@ -5328,7 +5328,7 @@
           "duration_sec": 51,
           "published_at": "2026-10-17T10:47:12Z",
           "views": 528,
-          "likes": 10,
+          "likes": 9,
           "url": "https://www.youtube.com/shorts/W7DA74UtB64"
         },
         {
@@ -5358,7 +5358,7 @@
           "duration_sec": 56,
           "published_at": "2026-11-07T03:12:08Z",
           "views": 430,
-          "likes": 12,
+          "likes": 11,
           "url": "https://www.youtube.com/shorts/jnvWZaeeGKw"
         },
         {
@@ -5378,7 +5378,7 @@
           "duration_sec": 32,
           "published_at": "2026-09-06T12:23:26Z",
           "views": 366,
-          "likes": 17,
+          "likes": 16,
           "url": "https://www.youtube.com/shorts/aCF1EXp5usc"
         },
         {
@@ -5428,7 +5428,7 @@
           "duration_sec": 54,
           "published_at": "2026-08-27T13:00:42Z",
           "views": 300,
-          "likes": 8,
+          "likes": 7,
           "url": "https://www.youtube.com/shorts/JoZoIA1usvw"
         },
         {
@@ -5437,7 +5437,7 @@
           "type": "shorts",
           "duration_sec": 60,
           "published_at": "2026-11-24T23:07:05Z",
-          "views": 258,
+          "views": 261,
           "likes": 8,
           "url": "https://www.youtube.com/shorts/Xsxv8yxnQb4"
         },
@@ -5458,7 +5458,7 @@
           "duration_sec": 50,
           "published_at": "2026-09-24T04:21:07Z",
           "views": 213,
-          "likes": 7,
+          "likes": 6,
           "url": "https://www.youtube.com/shorts/bIQ1IhbE14Y"
         },
         {
@@ -5478,7 +5478,7 @@
           "duration_sec": 39,
           "published_at": "2026-09-20T17:54:12Z",
           "views": 209,
-          "likes": 8,
+          "likes": 7,
           "url": "https://www.youtube.com/shorts/QNfLSU1digQ"
         },
         {
@@ -5488,7 +5488,7 @@
           "duration_sec": 58,
           "published_at": "2026-11-11T16:41:33Z",
           "views": 205,
-          "likes": 7,
+          "likes": 6,
           "url": "https://www.youtube.com/shorts/yyh3zQxzwuk"
         },
         {
@@ -5537,7 +5537,7 @@
           "type": "shorts",
           "duration_sec": 32,
           "published_at": "2026-12-13T17:14:15Z",
-          "views": 144,
+          "views": 153,
           "likes": 12,
           "url": "https://www.youtube.com/shorts/HDc0A8yYPXI"
         },
@@ -5558,7 +5558,7 @@
           "duration_sec": 60,
           "published_at": "2026-08-23T18:15:42Z",
           "views": 136,
-          "likes": 7,
+          "likes": 6,
           "url": "https://www.youtube.com/shorts/8Z3XLdRQGzg"
         },
         {
@@ -5568,8 +5568,18 @@
           "duration_sec": 16,
           "published_at": "2026-09-30T22:00:23Z",
           "views": 133,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/5YxEsU_xSpA"
+        },
+        {
+          "id": "CI6mOpLQM90",
+          "title": "@Risha_Kuznetsova#хочешь#авторскаяпесня#аринакузнецова#ариша#singer#вокал#музыка#врек#втоп#хит",
+          "type": "shorts",
+          "duration_sec": 38,
+          "published_at": "2026-12-15T20:21:24Z",
+          "views": 132,
+          "likes": 10,
+          "url": "https://www.youtube.com/shorts/CI6mOpLQM90"
         },
         {
           "id": "uCZ1He2hezU",
@@ -5597,7 +5607,7 @@
           "type": "shorts",
           "duration_sec": 57,
           "published_at": "2026-09-02T21:20:18Z",
-          "views": 123,
+          "views": 124,
           "likes": 9,
           "url": "https://www.youtube.com/shorts/p_ZmkP8KaV8"
         },
@@ -5607,7 +5617,7 @@
           "type": "shorts",
           "duration_sec": 58,
           "published_at": "2026-11-12T21:54:17Z",
-          "views": 119,
+          "views": 120,
           "likes": 3,
           "url": "https://www.youtube.com/shorts/aToHVPCB_Kc"
         },
@@ -5638,7 +5648,7 @@
           "duration_sec": 40,
           "published_at": "2026-09-22T21:33:05Z",
           "views": 107,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/tA3_hTpWt7Q"
         },
         {
@@ -5667,7 +5677,7 @@
           "type": "shorts",
           "duration_sec": 35,
           "published_at": "2026-12-08T22:17:21Z",
-          "views": 96,
+          "views": 99,
           "likes": 8,
           "url": "https://www.youtube.com/shorts/E5M9Nc-oGt4"
         },
@@ -5708,7 +5718,7 @@
           "duration_sec": 60,
           "published_at": "2026-10-04T21:07:04Z",
           "views": 91,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/hHlW-eiBnCY"
         },
         {
@@ -5720,6 +5730,16 @@
           "views": 90,
           "likes": 6,
           "url": "https://www.youtube.com/shorts/OByMntclctQ"
+        },
+        {
+          "id": "b_PDxBPX9Ss",
+          "title": "@Risha_Kuznetsova#кофе#авторскаяпесня#аринакузнецова#ариша#singer#музыка#figureskating#врек#втоп#ok",
+          "type": "shorts",
+          "duration_sec": 44,
+          "published_at": "2026-12-13T21:37:27Z",
+          "views": 89,
+          "likes": 8,
+          "url": "https://www.youtube.com/shorts/b_PDxBPX9Ss"
         },
         {
           "id": "Fuq9u7G25wI",
@@ -5742,16 +5762,6 @@
           "url": "https://www.youtube.com/shorts/Ak1ZeDGW8hI"
         },
         {
-          "id": "b_PDxBPX9Ss",
-          "title": "@Risha_Kuznetsova#кофе#авторскаяпесня#аринакузнецова#ариша#singer#музыка#figureskating#врек#втоп#ok",
-          "type": "shorts",
-          "duration_sec": 44,
-          "published_at": "2026-12-13T21:37:27Z",
-          "views": 85,
-          "likes": 8,
-          "url": "https://www.youtube.com/shorts/b_PDxBPX9Ss"
-        },
-        {
           "id": "4RDR64S5er0",
           "title": "@nikamoiseeva@окаянная#авторскаяпесня#никамоисеева#singer#вокал#музыка#пропесни#панда#врек#втоп#хит",
           "type": "shorts",
@@ -5772,23 +5782,13 @@
           "url": "https://www.youtube.com/shorts/Qc3UCdH7a2s"
         },
         {
-          "id": "CI6mOpLQM90",
-          "title": "@Risha_Kuznetsova#хочешь#авторскаяпесня#аринакузнецова#ариша#singer#вокал#музыка#врек#втоп#хит",
-          "type": "shorts",
-          "duration_sec": 38,
-          "published_at": "2026-12-15T20:21:24Z",
-          "views": 82,
-          "likes": 4,
-          "url": "https://www.youtube.com/shorts/CI6mOpLQM90"
-        },
-        {
           "id": "Lfzd4RQinNU",
           "title": "@nikamoiseeva#песенкакрокодилагены#шаинский#кавер#никамоисеева#singer#музыка#деньрождения#врек#втоп",
           "type": "shorts",
           "duration_sec": 41,
           "published_at": "2026-11-05T22:36:03Z",
           "views": 82,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/Lfzd4RQinNU"
         },
         {
@@ -5838,7 +5838,7 @@
           "duration_sec": 56,
           "published_at": "2026-09-30T22:54:29Z",
           "views": 80,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/b7NIN9XACWY"
         },
         {
@@ -5858,7 +5858,7 @@
           "duration_sec": 57,
           "published_at": "2026-09-23T04:35:33Z",
           "views": 79,
-          "likes": 4,
+          "likes": 3,
           "url": "https://www.youtube.com/shorts/RQnuxdlykQk"
         },
         {
@@ -5882,6 +5882,16 @@
           "url": "https://www.youtube.com/shorts/11oTKfoQfpI"
         },
         {
+          "id": "eWGj-k_uEJI",
+          "title": "@nikamoiseeva#окаянная#релиз#авторскаяпесня#никамоисеева#singer#музыка#dance#врек#втоп#пропесни#хит",
+          "type": "shorts",
+          "duration_sec": 59,
+          "published_at": "2026-12-11T21:20:29Z",
+          "views": 74,
+          "likes": 6,
+          "url": "https://www.youtube.com/shorts/eWGj-k_uEJI"
+        },
+        {
           "id": "dLNyLWAWqZE",
           "title": "@Risha_Kuznetsova#платьице#авторскаяпесня#аринакузнецова#ариша#singer#вокал#музыка#врек#втоп#хит#ok",
           "type": "shorts",
@@ -5890,16 +5900,6 @@
           "views": 74,
           "likes": 1,
           "url": "https://www.youtube.com/shorts/dLNyLWAWqZE"
-        },
-        {
-          "id": "eWGj-k_uEJI",
-          "title": "@nikamoiseeva#окаянная#релиз#авторскаяпесня#никамоисеева#singer#музыка#dance#врек#втоп#пропесни#хит",
-          "type": "shorts",
-          "duration_sec": 59,
-          "published_at": "2026-12-11T21:20:29Z",
-          "views": 73,
-          "likes": 6,
-          "url": "https://www.youtube.com/shorts/eWGj-k_uEJI"
         },
         {
           "id": "ZKl2OHI7SLY",
@@ -5952,6 +5952,16 @@
           "url": "https://www.youtube.com/shorts/P1wWcwYhBvE"
         },
         {
+          "id": "-aJB8gU2Dso",
+          "title": "@Risha_Kuznetsova#трекивместобукетов#авторскаяпесня#аринакузнецова#ариша#singer#музыка#врек#топ",
+          "type": "shorts",
+          "duration_sec": 52,
+          "published_at": "2026-12-14T21:57:27Z",
+          "views": 66,
+          "likes": 7,
+          "url": "https://www.youtube.com/shorts/-aJB8gU2Dso"
+        },
+        {
           "id": "MY2Lv9kwbOE",
           "title": "@Risha_Kuznetsova#втрендыбалалайка#авторскаяпесня#аринакузнецова#ариша#singer#dance#музыка#врек#топ",
           "type": "shorts",
@@ -5962,23 +5972,13 @@
           "url": "https://www.youtube.com/shorts/MY2Lv9kwbOE"
         },
         {
-          "id": "-aJB8gU2Dso",
-          "title": "@Risha_Kuznetsova#трекивместобукетов#авторскаяпесня#аринакузнецова#ариша#singer#музыка#врек#топ",
-          "type": "shorts",
-          "duration_sec": 52,
-          "published_at": "2026-12-14T21:57:27Z",
-          "views": 61,
-          "likes": 7,
-          "url": "https://www.youtube.com/shorts/-aJB8gU2Dso"
-        },
-        {
           "id": "2Nfl6f3-Fbw",
           "title": "@Risha_Kuznetsova#светлоечувство#settlers#кавер#аринакузнецова#ариша#singer#музыка#врек#втоп#хит#ok",
           "type": "shorts",
           "duration_sec": 25,
           "published_at": "2026-11-05T03:43:51Z",
           "views": 60,
-          "likes": 5,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/2Nfl6f3-Fbw"
         },
         {
@@ -5997,7 +5997,7 @@
           "type": "horizontal",
           "duration_sec": 240,
           "published_at": "2026-08-18T22:50:31Z",
-          "views": 55,
+          "views": 56,
           "likes": 12,
           "url": "https://www.youtube.com/watch?v=Qg6dixDa3cM"
         },
@@ -6047,18 +6047,18 @@
           "type": "shorts",
           "duration_sec": 60,
           "published_at": "2026-12-14T23:09:12Z",
-          "views": 36,
-          "likes": 4,
+          "views": 39,
+          "likes": 5,
           "url": "https://www.youtube.com/shorts/qDgJOJB2rwE"
         },
         {
           "id": "noRCHHjcOAM",
-          "title": "@gellertlera#сменяхватит#авторскаяпесня#лерагеллерт#singer#вокал#музыка#dance#врек#топ#newmusic",
+          "title": "@gellertlera#сменяхватит#авторскаяпесня#лерагеллерт#singer#вокал#музыка#dance#врек#втоп#music#хит",
           "type": "shorts",
           "duration_sec": 60,
           "published_at": "2026-12-15T22:27:02Z",
-          "views": 20,
-          "likes": 3,
+          "views": 29,
+          "likes": 4,
           "url": "https://www.youtube.com/shorts/noRCHHjcOAM"
         }
       ]
@@ -6074,9 +6074,9 @@
         "total_videos": 103,
         "shorts_count": 103,
         "horizontal_count": 0,
-        "total_views": 72441,
+        "total_views": 72445,
         "total_likes": 1276,
-        "shorts_views": 72441,
+        "shorts_views": 72445,
         "shorts_likes": 1276,
         "horizontal_views": 0,
         "horizontal_likes": 0
@@ -6353,6 +6353,16 @@
           "url": "https://www.youtube.com/shorts/8JBIGQYHvjo"
         },
         {
+          "id": "7bnN7U4q-Ps",
+          "title": "Авторская песня Ники Моисеевой \" Ай ,Люли,да ай Люли\"",
+          "type": "shorts",
+          "duration_sec": 25,
+          "published_at": "2026-02-19T19:13:12Z",
+          "views": 1256,
+          "likes": 24,
+          "url": "https://www.youtube.com/shorts/7bnN7U4q-Ps"
+        },
+        {
           "id": "dWg53oOtNPE",
           "title": "Ласточка моя. Ника Моисеева.",
           "type": "shorts",
@@ -6361,16 +6371,6 @@
           "views": 1255,
           "likes": 32,
           "url": "https://www.youtube.com/shorts/dWg53oOtNPE"
-        },
-        {
-          "id": "7bnN7U4q-Ps",
-          "title": "Авторская песня Ники Моисеевой \" Ай ,Люли,да ай Люли\"",
-          "type": "shorts",
-          "duration_sec": 25,
-          "published_at": "2026-02-19T19:13:12Z",
-          "views": 1255,
-          "likes": 24,
-          "url": "https://www.youtube.com/shorts/7bnN7U4q-Ps"
         },
         {
           "id": "By0JBTJjP5o",
@@ -6558,7 +6558,7 @@
           "type": "shorts",
           "duration_sec": 61,
           "published_at": "2026-12-13T12:13:50Z",
-          "views": 938,
+          "views": 941,
           "likes": 15,
           "url": "https://www.youtube.com/shorts/pgLcaAkl-QA"
         },
@@ -7125,9 +7125,9 @@
         "total_videos": 200,
         "shorts_count": 200,
         "horizontal_count": 0,
-        "total_views": 148507,
+        "total_views": 148530,
         "total_likes": 2137,
-        "shorts_views": 148507,
+        "shorts_views": 148530,
         "shorts_likes": 2137,
         "horizontal_views": 0,
         "horizontal_likes": 0
@@ -7259,7 +7259,7 @@
           "type": "shorts",
           "duration_sec": 41,
           "published_at": "2026-10-02T17:09:41Z",
-          "views": 1585,
+          "views": 1586,
           "likes": 23,
           "url": "https://www.youtube.com/shorts/HMl5T2d0e40"
         },
@@ -7619,7 +7619,7 @@
           "type": "shorts",
           "duration_sec": 46,
           "published_at": "2026-11-23T17:56:32Z",
-          "views": 1219,
+          "views": 1220,
           "likes": 19,
           "url": "https://www.youtube.com/shorts/IR286Hf_aZk"
         },
@@ -8049,7 +8049,7 @@
           "type": "shorts",
           "duration_sec": 32,
           "published_at": "2026-08-26T15:26:50Z",
-          "views": 783,
+          "views": 784,
           "likes": 14,
           "url": "https://www.youtube.com/shorts/r9cg9pMQ_YM"
         },
@@ -8324,6 +8324,16 @@
           "url": "https://www.youtube.com/shorts/_D772Fa-NAE"
         },
         {
+          "id": "hJL56XX_IaA",
+          "title": "#музыка #рек #стрим #@nikamoiseeva #стримерша",
+          "type": "shorts",
+          "duration_sec": 15,
+          "published_at": "2026-10-14T18:44:13Z",
+          "views": 302,
+          "likes": 4,
+          "url": "https://www.youtube.com/shorts/hJL56XX_IaA"
+        },
+        {
           "id": "747o37XIeSo",
           "title": "#музыка #рек #стрим #стримерша #@nikamoiseeva",
           "type": "shorts",
@@ -8342,16 +8352,6 @@
           "views": 300,
           "likes": 0,
           "url": "https://www.youtube.com/shorts/iW3w6Y-R7uk"
-        },
-        {
-          "id": "hJL56XX_IaA",
-          "title": "#музыка #рек #стрим #@nikamoiseeva #стримерша",
-          "type": "shorts",
-          "duration_sec": 15,
-          "published_at": "2026-10-14T18:44:13Z",
-          "views": 283,
-          "likes": 4,
-          "url": "https://www.youtube.com/shorts/hJL56XX_IaA"
         },
         {
           "id": "TWqSOzUAUHg",
@@ -8824,6 +8824,16 @@
           "url": "https://www.youtube.com/shorts/xBWCXCOaYNM"
         },
         {
+          "id": "oUNGWasVts8",
+          "title": "#переводпесни #челентано #ностальгик #стрим #музыка #‎⁨@nikamoiseeva⁩  #viralvideo",
+          "type": "shorts",
+          "duration_sec": 55,
+          "published_at": "2026-12-09T19:23:49Z",
+          "views": 31,
+          "likes": 2,
+          "url": "https://www.youtube.com/shorts/oUNGWasVts8"
+        },
+        {
           "id": "9D9epSTsiSA",
           "title": "#музыка #рек #никамоисеева #eurovision #@nikamoiseeva",
           "type": "shorts",
@@ -8842,16 +8852,6 @@
           "views": 31,
           "likes": 2,
           "url": "https://www.youtube.com/shorts/GDx6uu4lr8k"
-        },
-        {
-          "id": "oUNGWasVts8",
-          "title": "#переводпесни #челентано #ностальгик #стрим #музыка #‎⁨@nikamoiseeva⁩  #viralvideo",
-          "type": "shorts",
-          "duration_sec": 55,
-          "published_at": "2026-12-09T19:23:49Z",
-          "views": 30,
-          "likes": 2,
-          "url": "https://www.youtube.com/shorts/oUNGWasVts8"
         },
         {
           "id": "RBBQe_-eMoU",
@@ -9146,10 +9146,10 @@
         "total_videos": 200,
         "shorts_count": 200,
         "horizontal_count": 0,
-        "total_views": 106404,
-        "total_likes": 1301,
-        "shorts_views": 106404,
-        "shorts_likes": 1301,
+        "total_views": 105484,
+        "total_likes": 1292,
+        "shorts_views": 105484,
+        "shorts_likes": 1292,
         "horizontal_views": 0,
         "horizontal_likes": 0
       },
@@ -9190,8 +9190,8 @@
           "type": "shorts",
           "duration_sec": 43,
           "published_at": "2026-11-20T17:27:19Z",
-          "views": 1576,
-          "likes": 31,
+          "views": 1577,
+          "likes": 32,
           "url": "https://www.youtube.com/shorts/DfL9gxkkCgQ"
         },
         {
@@ -9445,6 +9445,16 @@
           "url": "https://www.youtube.com/shorts/17pjiWzsmF4"
         },
         {
+          "id": "oDolno7NCkI",
+          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+          "type": "shorts",
+          "duration_sec": 17,
+          "published_at": "2026-11-22T15:16:52Z",
+          "views": 1117,
+          "likes": 5,
+          "url": "https://www.youtube.com/shorts/oDolno7NCkI"
+        },
+        {
           "id": "eDPxdoBSV0k",
           "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
           "type": "shorts",
@@ -9453,16 +9463,6 @@
           "views": 1115,
           "likes": 20,
           "url": "https://www.youtube.com/shorts/eDPxdoBSV0k"
-        },
-        {
-          "id": "oDolno7NCkI",
-          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-          "type": "shorts",
-          "duration_sec": 17,
-          "published_at": "2026-11-22T15:16:52Z",
-          "views": 1114,
-          "likes": 5,
-          "url": "https://www.youtube.com/shorts/oDolno7NCkI"
         },
         {
           "id": "QxPdTNJtnWA",
@@ -9853,16 +9853,6 @@
           "views": 941,
           "likes": 20,
           "url": "https://www.youtube.com/shorts/6wCM78U3DRc"
-        },
-        {
-          "id": "M-qJ3VDpEas",
-          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-          "type": "shorts",
-          "duration_sec": 15,
-          "published_at": "2026-10-01T12:16:02Z",
-          "views": 939,
-          "likes": 14,
-          "url": "https://www.youtube.com/shorts/M-qJ3VDpEas"
         },
         {
           "id": "REHEpEK6gAU",
@@ -10945,6 +10935,16 @@
           "url": "https://www.youtube.com/shorts/Xxmvlss87Qk"
         },
         {
+          "id": "Xxoev4UViUE",
+          "title": "@nikamoiseeva #певица #песни #окаянная #music #love #shorts #top #hit #youtubeshorts #trending",
+          "type": "shorts",
+          "duration_sec": 10,
+          "published_at": "2026-12-15T13:18:41Z",
+          "views": 10,
+          "likes": 4,
+          "url": "https://www.youtube.com/shorts/Xxoev4UViUE"
+        },
+        {
           "id": "ckFqrZIcA9o",
           "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
           "type": "shorts",
@@ -11075,6 +11075,26 @@
           "url": "https://www.youtube.com/shorts/RTrW2y4ZZDE"
         },
         {
+          "id": "r8_nUHITrac",
+          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+          "type": "shorts",
+          "duration_sec": 24,
+          "published_at": "2026-12-16T13:33:10Z",
+          "views": 7,
+          "likes": 2,
+          "url": "https://www.youtube.com/shorts/r8_nUHITrac"
+        },
+        {
+          "id": "ZOmLYr3W9V4",
+          "title": "@nikamoiseeva #певица #песни #окаянная #music #love #shorts #top #hit #youtubeshorts #trending",
+          "type": "shorts",
+          "duration_sec": 61,
+          "published_at": "2026-12-15T15:31:51Z",
+          "views": 7,
+          "likes": 2,
+          "url": "https://www.youtube.com/shorts/ZOmLYr3W9V4"
+        },
+        {
           "id": "JoJYgsPitUs",
           "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
           "type": "shorts",
@@ -11105,6 +11125,16 @@
           "url": "https://www.youtube.com/shorts/JM4A8TvFXQQ"
         },
         {
+          "id": "ZplrBkFxDZw",
+          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+          "type": "shorts",
+          "duration_sec": 27,
+          "published_at": "2026-12-14T15:21:05Z",
+          "views": 6,
+          "likes": 3,
+          "url": "https://www.youtube.com/shorts/ZplrBkFxDZw"
+        },
+        {
           "id": "sr3GXhnH9eQ",
           "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
           "type": "shorts",
@@ -11113,36 +11143,6 @@
           "views": 6,
           "likes": 3,
           "url": "https://www.youtube.com/shorts/sr3GXhnH9eQ"
-        },
-        {
-          "id": "ZOmLYr3W9V4",
-          "title": "@nikamoiseeva #певица #песни #окаянная #music #love #shorts #top #hit #youtubeshorts #trending",
-          "type": "shorts",
-          "duration_sec": 61,
-          "published_at": "2026-12-15T15:31:51Z",
-          "views": 5,
-          "likes": 2,
-          "url": "https://www.youtube.com/shorts/ZOmLYr3W9V4"
-        },
-        {
-          "id": "Xxoev4UViUE",
-          "title": "@nikamoiseeva #певица #песни #окаянная #music #love #shorts #top #hit #youtubeshorts #trending",
-          "type": "shorts",
-          "duration_sec": 10,
-          "published_at": "2026-12-15T13:18:41Z",
-          "views": 5,
-          "likes": 2,
-          "url": "https://www.youtube.com/shorts/Xxoev4UViUE"
-        },
-        {
-          "id": "ZplrBkFxDZw",
-          "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-          "type": "shorts",
-          "duration_sec": 27,
-          "published_at": "2026-12-14T15:21:05Z",
-          "views": 5,
-          "likes": 3,
-          "url": "https://www.youtube.com/shorts/ZplrBkFxDZw"
         },
         {
           "id": "DSwqdlTAQTk",
