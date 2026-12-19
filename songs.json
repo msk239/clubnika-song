@@ -1,7 +1,7 @@
 {
-  "sslCount": 734,
-  "sheetCount": 734,
-  "totalUnique": 734,
+  "sslCount": 735,
+  "sheetCount": 735,
+  "totalUnique": 735,
   "songs": [
     {
       "title": "Босая",
@@ -3857,6 +3857,13 @@
       "title": "Неси меня река",
       "artist": "Ника Моисеева",
       "timesPlayed": 3,
+      "inSsl": true,
+      "inSheet": true
+    },
+    {
+      "title": "Окаянная",
+      "artist": "Ника Моисеева",
+      "timesPlayed": 0,
       "inSsl": true,
       "inSheet": true
     },
