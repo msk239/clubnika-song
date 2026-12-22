@@ -4,15 +4,15 @@
     "channel_id": "UClRIVrM8SwxakMMWQ_rEvdA",
     "channel_url": "https://www.youtube.com/@msk239",
     "avatar_url": "https://yt3.ggpht.com/dBGf9uv98Qs-pZLz1L_q1W8uAPDZz6VNFqo7G-L5w69W_V0Jlud398RU3ro3LML9ZJiOwlDcew=s800-c-k-c0x00ffffff-no-rj",
-    "total_videos": 725,
-    "shorts_count": 668,
+    "total_videos": 727,
+    "shorts_count": 670,
     "horizontal_count": 57,
-    "total_views": 827385,
-    "total_likes": 30062,
-    "shorts_views": 817486,
-    "shorts_likes": 29460,
-    "horizontal_views": 9899,
-    "horizontal_likes": 602
+    "total_views": 827976,
+    "total_likes": 30102,
+    "shorts_views": 818049,
+    "shorts_likes": 29496,
+    "horizontal_views": 9927,
+    "horizontal_likes": 606
   },
   "videos": [
     {
@@ -21,7 +21,7 @@
       "type": "shorts",
       "duration_sec": 49,
       "published_at": "2026-06-15T17:14:45Z",
-      "views": 31550,
+      "views": 31552,
       "likes": 1220,
       "url": "https://www.youtube.com/shorts/7LFQuTV0toM"
     },
@@ -61,7 +61,7 @@
       "type": "shorts",
       "duration_sec": 34,
       "published_at": "2026-03-28T06:30:36Z",
-      "views": 6672,
+      "views": 6673,
       "likes": 205,
       "url": "https://www.youtube.com/shorts/9UBWCioroKU"
     },
@@ -71,7 +71,7 @@
       "type": "shorts",
       "duration_sec": 47,
       "published_at": "2026-06-08T17:31:24Z",
-      "views": 6336,
+      "views": 6340,
       "likes": 168,
       "url": "https://www.youtube.com/shorts/3b1jLebIK0M"
     },
@@ -81,7 +81,7 @@
       "type": "shorts",
       "duration_sec": 33,
       "published_at": "2026-10-07T17:35:28Z",
-      "views": 5543,
+      "views": 5544,
       "likes": 101,
       "url": "https://www.youtube.com/shorts/hvVFfhCBaRM"
     },
@@ -91,7 +91,7 @@
       "type": "shorts",
       "duration_sec": 34,
       "published_at": "2026-03-13T04:16:55Z",
-      "views": 5326,
+      "views": 5327,
       "likes": 122,
       "url": "https://www.youtube.com/shorts/87ZCQveEo70"
     },
@@ -141,7 +141,7 @@
       "type": "shorts",
       "duration_sec": 39,
       "published_at": "2026-09-28T17:26:23Z",
-      "views": 4758,
+      "views": 4760,
       "likes": 89,
       "url": "https://www.youtube.com/shorts/k1OyREgGX1g"
     },
@@ -171,7 +171,7 @@
       "type": "shorts",
       "duration_sec": 34,
       "published_at": "2026-04-06T11:02:43Z",
-      "views": 4173,
+      "views": 4175,
       "likes": 135,
       "url": "https://www.youtube.com/shorts/5ewySNzJJ5Y"
     },
@@ -281,7 +281,7 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-06-01T15:49:19Z",
-      "views": 3001,
+      "views": 3003,
       "likes": 120,
       "url": "https://www.youtube.com/shorts/sKijMt12dok"
     },
@@ -501,7 +501,7 @@
       "type": "shorts",
       "duration_sec": 53,
       "published_at": "2026-10-08T16:14:20Z",
-      "views": 2151,
+      "views": 2152,
       "likes": 65,
       "url": "https://www.youtube.com/shorts/05z7hxS6q5w"
     },
@@ -606,12 +606,22 @@
       "url": "https://www.youtube.com/shorts/iHr0TSFsBDs"
     },
     {
+      "id": "LCXej3_YL-c",
+      "title": "Интересно, как звучал этот хит в его исполнении 🤔 Хотели бы услышать? #переводпесни #ностальгия",
+      "type": "shorts",
+      "duration_sec": 43,
+      "published_at": "2026-11-21T11:38:00Z",
+      "views": 2034,
+      "likes": 74,
+      "url": "https://www.youtube.com/shorts/LCXej3_YL-c"
+    },
+    {
       "id": "Zr0BjI2bB9E",
       "title": "Реченька-речушка - М. Девятова | кавер - Ника Моисеева | @nikamoiseeva",
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-05-02T10:29:42Z",
-      "views": 2028,
+      "views": 2034,
       "likes": 149,
       "url": "https://www.youtube.com/shorts/Zr0BjI2bB9E"
     },
@@ -631,7 +641,7 @@
       "type": "shorts",
       "duration_sec": 23,
       "published_at": "2026-07-30T08:08:00Z",
-      "views": 1994,
+      "views": 1995,
       "likes": 78,
       "url": "https://www.youtube.com/shorts/bY5Vk0MjqiU"
     },
@@ -661,7 +671,7 @@
       "type": "shorts",
       "duration_sec": 45,
       "published_at": "2026-10-10T17:38:32Z",
-      "views": 1915,
+      "views": 1916,
       "likes": 50,
       "url": "https://www.youtube.com/shorts/93ssHntzpcQ"
     },
@@ -681,9 +691,19 @@
       "type": "shorts",
       "duration_sec": 59,
       "published_at": "2026-10-18T14:10:43Z",
-      "views": 1867,
+      "views": 1875,
       "likes": 66,
       "url": "https://www.youtube.com/shorts/jDvJXZuR3aE"
+    },
+    {
+      "id": "lie5o9aExpg",
+      "title": "Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне? #переводпесни #felicità #music",
+      "type": "shorts",
+      "duration_sec": 44,
+      "published_at": "2026-11-25T17:35:48Z",
+      "views": 1872,
+      "likes": 58,
+      "url": "https://www.youtube.com/shorts/lie5o9aExpg"
     },
     {
       "id": "Bo9G0A2e0Og",
@@ -704,26 +724,6 @@
       "views": 1854,
       "likes": 47,
       "url": "https://www.youtube.com/shorts/pPqPRQRLo2Y"
-    },
-    {
-      "id": "lie5o9aExpg",
-      "title": "Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне? #переводпесни #felicità #music",
-      "type": "shorts",
-      "duration_sec": 44,
-      "published_at": "2026-11-25T17:35:48Z",
-      "views": 1848,
-      "likes": 57,
-      "url": "https://www.youtube.com/shorts/lie5o9aExpg"
-    },
-    {
-      "id": "LCXej3_YL-c",
-      "title": "Интересно, как звучал этот хит в его исполнении 🤔 Хотели бы услышать? #переводпесни #ностальгия",
-      "type": "shorts",
-      "duration_sec": 43,
-      "published_at": "2026-11-21T11:38:00Z",
-      "views": 1848,
-      "likes": 67,
-      "url": "https://www.youtube.com/shorts/LCXej3_YL-c"
     },
     {
       "id": "_EXSZN0GoVY",
@@ -891,7 +891,7 @@
       "type": "shorts",
       "duration_sec": 51,
       "published_at": "2026-11-01T17:33:06Z",
-      "views": 1721,
+      "views": 1722,
       "likes": 80,
       "url": "https://www.youtube.com/shorts/uEumClHbZmc"
     },
@@ -921,7 +921,7 @@
       "type": "shorts",
       "duration_sec": 58,
       "published_at": "2026-05-18T15:41:37Z",
-      "views": 1709,
+      "views": 1713,
       "likes": 102,
       "url": "https://www.youtube.com/shorts/8GQBMVD_MQo"
     },
@@ -961,7 +961,7 @@
       "type": "shorts",
       "duration_sec": 31,
       "published_at": "2026-09-07T17:34:18Z",
-      "views": 1649,
+      "views": 1650,
       "likes": 30,
       "url": "https://www.youtube.com/shorts/jAzov4WpmQU"
     },
@@ -981,7 +981,7 @@
       "type": "shorts",
       "duration_sec": 52,
       "published_at": "2026-03-05T06:40:21Z",
-      "views": 1621,
+      "views": 1622,
       "likes": 101,
       "url": "https://www.youtube.com/shorts/_S_0dXCgxpY"
     },
@@ -1001,8 +1001,8 @@
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-11-04T13:59:21Z",
-      "views": 1614,
-      "likes": 75,
+      "views": 1617,
+      "likes": 76,
       "url": "https://www.youtube.com/shorts/ocBbWe-avg0"
     },
     {
@@ -1021,7 +1021,7 @@
       "type": "shorts",
       "duration_sec": 34,
       "published_at": "2026-03-18T17:17:31Z",
-      "views": 1579,
+      "views": 1582,
       "likes": 53,
       "url": "https://www.youtube.com/shorts/4W5xrXpAfWc"
     },
@@ -1031,7 +1031,7 @@
       "type": "shorts",
       "duration_sec": 43,
       "published_at": "2026-11-20T20:52:23Z",
-      "views": 1577,
+      "views": 1579,
       "likes": 62,
       "url": "https://www.youtube.com/shorts/MAQ8W63JiC8"
     },
@@ -1051,7 +1051,7 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-08-21T14:48:34Z",
-      "views": 1566,
+      "views": 1567,
       "likes": 49,
       "url": "https://www.youtube.com/shorts/c3gzcFoYVmI"
     },
@@ -1126,6 +1126,16 @@
       "url": "https://www.youtube.com/shorts/FHhcpQqorsA"
     },
     {
+      "id": "BNQBDR5ZpDI",
+      "title": "Avatar - DJ Unix & Аnna, кавер - Ника Моисеева | @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 61,
+      "published_at": "2026-04-04T04:00:09Z",
+      "views": 1530,
+      "likes": 130,
+      "url": "https://www.youtube.com/shorts/BNQBDR5ZpDI"
+    },
+    {
       "id": "-_RQotkFbog",
       "title": "Pink - Try на русском! Эта песня дает столько веры в себя и энергии продолжать дальше 🔥💪🏻",
       "type": "shorts",
@@ -1141,9 +1151,19 @@
       "type": "shorts",
       "duration_sec": 43,
       "published_at": "2026-04-26T11:56:37Z",
-      "views": 1527,
+      "views": 1528,
       "likes": 83,
       "url": "https://www.youtube.com/shorts/G9BU4qbqxM8"
+    },
+    {
+      "id": "fa7S8Gy5vFc",
+      "title": "Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне? #felicità",
+      "type": "shorts",
+      "duration_sec": 44,
+      "published_at": "2026-11-26T15:41:33Z",
+      "views": 1527,
+      "likes": 56,
+      "url": "https://www.youtube.com/shorts/fa7S8Gy5vFc"
     },
     {
       "id": "g2zn7LHgS7E",
@@ -1156,34 +1176,14 @@
       "url": "https://www.youtube.com/shorts/g2zn7LHgS7E"
     },
     {
-      "id": "fa7S8Gy5vFc",
-      "title": "Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне? #felicità",
-      "type": "shorts",
-      "duration_sec": 44,
-      "published_at": "2026-11-26T15:41:33Z",
-      "views": 1525,
-      "likes": 56,
-      "url": "https://www.youtube.com/shorts/fa7S8Gy5vFc"
-    },
-    {
       "id": "vSKc2bwLV6E",
       "title": "Ника Моисеева - То не ветер ветку клонит («Лучина») | кавер",
       "type": "shorts",
       "duration_sec": 57,
       "published_at": "2026-11-22T17:40:16Z",
-      "views": 1524,
+      "views": 1525,
       "likes": 91,
       "url": "https://www.youtube.com/shorts/vSKc2bwLV6E"
-    },
-    {
-      "id": "BNQBDR5ZpDI",
-      "title": "Avatar - DJ Unix & Аnna, кавер - Ника Моисеева | @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 61,
-      "published_at": "2026-04-04T04:00:09Z",
-      "views": 1521,
-      "likes": 130,
-      "url": "https://www.youtube.com/shorts/BNQBDR5ZpDI"
     },
     {
       "id": "SSPAqyatRl8",
@@ -1261,9 +1261,19 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-10-29T09:43:29Z",
-      "views": 1485,
+      "views": 1487,
       "likes": 69,
       "url": "https://www.youtube.com/shorts/JA0IvmZYl1E"
+    },
+    {
+      "id": "i6kmoXKUA8U",
+      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-10-19T05:44:29Z",
+      "views": 1483,
+      "likes": 83,
+      "url": "https://www.youtube.com/shorts/i6kmoXKUA8U"
     },
     {
       "id": "3oZkApcWM6A",
@@ -1284,16 +1294,6 @@
       "views": 1480,
       "likes": 31,
       "url": "https://www.youtube.com/shorts/YZD0Yz7lNKQ"
-    },
-    {
-      "id": "i6kmoXKUA8U",
-      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-10-19T05:44:29Z",
-      "views": 1475,
-      "likes": 83,
-      "url": "https://www.youtube.com/shorts/i6kmoXKUA8U"
     },
     {
       "id": "ffCa_GvJe0k",
@@ -1331,7 +1331,7 @@
       "type": "shorts",
       "duration_sec": 61,
       "published_at": "2026-11-14T12:34:09Z",
-      "views": 1461,
+      "views": 1464,
       "likes": 43,
       "url": "https://www.youtube.com/shorts/KfDZnVKzfnY"
     },
@@ -1341,7 +1341,7 @@
       "type": "shorts",
       "duration_sec": 44,
       "published_at": "2026-12-01T06:28:14Z",
-      "views": 1455,
+      "views": 1456,
       "likes": 39,
       "url": "https://www.youtube.com/shorts/r1av8U40EP0"
     },
@@ -1426,6 +1426,16 @@
       "url": "https://www.youtube.com/shorts/HBPjUg_eXWI"
     },
     {
+      "id": "9Qaak4dbv_U",
+      "title": "А вы знали об этом? #переводпесни #ностальгия #music #saraperchetiamo",
+      "type": "shorts",
+      "duration_sec": 44,
+      "published_at": "2026-11-30T18:16:17Z",
+      "views": 1437,
+      "likes": 61,
+      "url": "https://www.youtube.com/shorts/9Qaak4dbv_U"
+    },
+    {
       "id": "mRL8YEXRfUY",
       "title": "Покажу вам кусочек нового трека Ники мои любимые - «Парень удалой».",
       "type": "shorts",
@@ -1446,16 +1456,6 @@
       "url": "https://www.youtube.com/shorts/d23tG-wyGSY"
     },
     {
-      "id": "9Qaak4dbv_U",
-      "title": "А вы знали об этом? #переводпесни #ностальгия #music #saraperchetiamo",
-      "type": "shorts",
-      "duration_sec": 44,
-      "published_at": "2026-11-30T18:16:17Z",
-      "views": 1434,
-      "likes": 61,
-      "url": "https://www.youtube.com/shorts/9Qaak4dbv_U"
-    },
-    {
       "id": "Wyfd0sYdq0M",
       "title": "ВИА Пламя - У солдата выходной | кавер - Ника Моисеева @Ника Мирного неба над головой #песня #9мая",
       "type": "shorts",
@@ -1464,6 +1464,16 @@
       "views": 1434,
       "likes": 89,
       "url": "https://www.youtube.com/shorts/Wyfd0sYdq0M"
+    },
+    {
+      "id": "9LS2HeJD9Zg",
+      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-10-16T07:11:43Z",
+      "views": 1426,
+      "likes": 71,
+      "url": "https://www.youtube.com/shorts/9LS2HeJD9Zg"
     },
     {
       "id": "10Zyva_aHwE",
@@ -1476,23 +1486,13 @@
       "url": "https://www.youtube.com/shorts/10Zyva_aHwE"
     },
     {
-      "id": "9LS2HeJD9Zg",
-      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-10-16T07:11:43Z",
-      "views": 1425,
-      "likes": 71,
-      "url": "https://www.youtube.com/shorts/9LS2HeJD9Zg"
-    },
-    {
       "id": "E7eaTrtakwI",
       "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песни «Василёк» 🤭",
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-11-03T07:11:27Z",
-      "views": 1424,
-      "likes": 62,
+      "views": 1425,
+      "likes": 63,
       "url": "https://www.youtube.com/shorts/E7eaTrtakwI"
     },
     {
@@ -1526,6 +1526,16 @@
       "url": "https://www.youtube.com/shorts/UgrGxJ_x5BQ"
     },
     {
+      "id": "66PT4wRMQzQ",
+      "title": "Игорь Тальков - Чистые пруды | Кавер: Ника Моисеева @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 60,
+      "published_at": "2026-11-21T05:25:35Z",
+      "views": 1413,
+      "likes": 57,
+      "url": "https://www.youtube.com/shorts/66PT4wRMQzQ"
+    },
+    {
       "id": "yx4_0cSH9aw",
       "title": "Ника Моисеева - Люли | Доступно на всех музыкальных площадках | #shorts #рекомендации #топ #тренд",
       "type": "shorts",
@@ -1536,22 +1546,12 @@
       "url": "https://www.youtube.com/shorts/yx4_0cSH9aw"
     },
     {
-      "id": "66PT4wRMQzQ",
-      "title": "Игорь Тальков - Чистые пруды | Кавер: Ника Моисеева @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 60,
-      "published_at": "2026-11-21T05:25:35Z",
-      "views": 1411,
-      "likes": 57,
-      "url": "https://www.youtube.com/shorts/66PT4wRMQzQ"
-    },
-    {
       "id": "1DwO3g5XuX4",
       "title": "Ника Моисеева @nikamoiseeva   - Ищу тебя (кавер) | из к/ф «31 июня»",
       "type": "shorts",
       "duration_sec": 56,
       "published_at": "2026-11-04T07:57:50Z",
-      "views": 1409,
+      "views": 1411,
       "likes": 56,
       "url": "https://www.youtube.com/shorts/1DwO3g5XuX4"
     },
@@ -1661,7 +1661,7 @@
       "type": "shorts",
       "duration_sec": 51,
       "published_at": "2026-08-31T17:54:13Z",
-      "views": 1385,
+      "views": 1387,
       "likes": 29,
       "url": "https://www.youtube.com/shorts/4kaaKS-TNok"
     },
@@ -1961,7 +1961,7 @@
       "type": "shorts",
       "duration_sec": 35,
       "published_at": "2026-10-26T17:12:41Z",
-      "views": 1307,
+      "views": 1308,
       "likes": 34,
       "url": "https://www.youtube.com/shorts/Xi-NKkt6tiM"
     },
@@ -1971,7 +1971,7 @@
       "type": "shorts",
       "duration_sec": 25,
       "published_at": "2026-10-23T14:57:45Z",
-      "views": 1306,
+      "views": 1307,
       "likes": 47,
       "url": "https://www.youtube.com/shorts/N_8RI8w89_Y"
     },
@@ -2061,9 +2061,19 @@
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-11-02T06:48:19Z",
-      "views": 1293,
+      "views": 1294,
       "likes": 47,
       "url": "https://www.youtube.com/shorts/YQUCzwuWIr0"
+    },
+    {
+      "id": "t6uT1HtQGDo",
+      "title": "А вы знали об этом? #переводпесни #ностальгия #музыка #music #saraperchetiamo",
+      "type": "shorts",
+      "duration_sec": 44,
+      "published_at": "2026-12-01T08:21:52Z",
+      "views": 1293,
+      "likes": 46,
+      "url": "https://www.youtube.com/shorts/t6uT1HtQGDo"
     },
     {
       "id": "Ce3VeE2doEs",
@@ -2086,14 +2096,14 @@
       "url": "https://www.youtube.com/shorts/VqtGJ82aaEw"
     },
     {
-      "id": "t6uT1HtQGDo",
-      "title": "А вы знали об этом? #переводпесни #ностальгия #музыка #music #saraperchetiamo",
+      "id": "Y4l5Qzi19gE",
+      "title": "Ника Моисеева - Последняя поэма (кавер) | @nikamoiseeva",
       "type": "shorts",
-      "duration_sec": 44,
-      "published_at": "2026-12-01T08:21:52Z",
-      "views": 1291,
-      "likes": 46,
-      "url": "https://www.youtube.com/shorts/t6uT1HtQGDo"
+      "duration_sec": 59,
+      "published_at": "2026-09-06T08:11:50Z",
+      "views": 1289,
+      "likes": 37,
+      "url": "https://www.youtube.com/shorts/Y4l5Qzi19gE"
     },
     {
       "id": "uDNRnupUugQ",
@@ -2104,16 +2114,6 @@
       "views": 1288,
       "likes": 32,
       "url": "https://www.youtube.com/shorts/uDNRnupUugQ"
-    },
-    {
-      "id": "Y4l5Qzi19gE",
-      "title": "Ника Моисеева - Последняя поэма (кавер) | @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 59,
-      "published_at": "2026-09-06T08:11:50Z",
-      "views": 1288,
-      "likes": 37,
-      "url": "https://www.youtube.com/shorts/Y4l5Qzi19gE"
     },
     {
       "id": "fN5CrAPGKK8",
@@ -2161,7 +2161,7 @@
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-10-18T12:19:54Z",
-      "views": 1277,
+      "views": 1278,
       "likes": 51,
       "url": "https://www.youtube.com/shorts/0yErHdFGYo4"
     },
@@ -2171,7 +2171,7 @@
       "type": "shorts",
       "duration_sec": 98,
       "published_at": "2026-11-29T18:19:46Z",
-      "views": 1274,
+      "views": 1276,
       "likes": 45,
       "url": "https://www.youtube.com/shorts/ENgf_YaDNc8"
     },
@@ -2204,6 +2204,16 @@
       "views": 1270,
       "likes": 61,
       "url": "https://www.youtube.com/shorts/n5Wvf1SQkr0"
+    },
+    {
+      "id": "iU13RZVbLZs",
+      "title": "Удивительно, что мой новый трек помог попасть в рекомендации старой песни «Василёк» 🤭",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-10-31T15:35:44Z",
+      "views": 1266,
+      "likes": 25,
+      "url": "https://www.youtube.com/shorts/iU13RZVbLZs"
     },
     {
       "id": "hkUKbMEoCso",
@@ -2284,16 +2294,6 @@
       "views": 1261,
       "likes": 33,
       "url": "https://www.youtube.com/shorts/BXGUVAAsmXw"
-    },
-    {
-      "id": "iU13RZVbLZs",
-      "title": "Удивительно, что мой новый трек помог попасть в рекомендации старой песни «Василёк» 🤭",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-10-31T15:35:44Z",
-      "views": 1260,
-      "likes": 24,
-      "url": "https://www.youtube.com/shorts/iU13RZVbLZs"
     },
     {
       "id": "fg7JSE9L0x8",
@@ -2391,7 +2391,7 @@
       "type": "shorts",
       "duration_sec": 59,
       "published_at": "2026-11-06T13:55:50Z",
-      "views": 1241,
+      "views": 1242,
       "likes": 78,
       "url": "https://www.youtube.com/shorts/dqh2_atxBVQ"
     },
@@ -2411,9 +2411,19 @@
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-10-14T04:17:13Z",
-      "views": 1238,
+      "views": 1239,
       "likes": 68,
       "url": "https://www.youtube.com/shorts/VSuGtUfgvuU"
+    },
+    {
+      "id": "HZwHn2T6Kak",
+      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-11-03T15:26:55Z",
+      "views": 1235,
+      "likes": 54,
+      "url": "https://www.youtube.com/shorts/HZwHn2T6Kak"
     },
     {
       "id": "P5Fk31jII2k",
@@ -2436,14 +2446,14 @@
       "url": "https://www.youtube.com/shorts/NWUDtZg2-dE"
     },
     {
-      "id": "HZwHn2T6Kak",
-      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "id": "w9yhc8dnFmE",
+      "title": "Интересно, как звучал этот хит в его исполнении 🤔 Хотели бы услышать? #переводпесни #ностальгия",
       "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-11-03T15:26:55Z",
-      "views": 1231,
-      "likes": 54,
-      "url": "https://www.youtube.com/shorts/HZwHn2T6Kak"
+      "duration_sec": 43,
+      "published_at": "2026-11-23T07:53:38Z",
+      "views": 1227,
+      "likes": 23,
+      "url": "https://www.youtube.com/shorts/w9yhc8dnFmE"
     },
     {
       "id": "TVnZJHeWkp4",
@@ -2494,16 +2504,6 @@
       "views": 1224,
       "likes": 50,
       "url": "https://www.youtube.com/shorts/p3-vAWQtVL8"
-    },
-    {
-      "id": "w9yhc8dnFmE",
-      "title": "Интересно, как звучал этот хит в его исполнении 🤔 Хотели бы услышать? #переводпесни #ностальгия",
-      "type": "shorts",
-      "duration_sec": 43,
-      "published_at": "2026-11-23T07:53:38Z",
-      "views": 1223,
-      "likes": 23,
-      "url": "https://www.youtube.com/shorts/w9yhc8dnFmE"
     },
     {
       "id": "ZNf0EzEDUGg",
@@ -2606,6 +2606,16 @@
       "url": "https://www.youtube.com/shorts/aVcF8smvwUY"
     },
     {
+      "id": "nGBxKsNp_aM",
+      "title": "Why Do You Cry - Thomas Anders | кавер - Ника Моисеева | @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 60,
+      "published_at": "2026-05-20T06:34:41Z",
+      "views": 1189,
+      "likes": 19,
+      "url": "https://www.youtube.com/shorts/nGBxKsNp_aM"
+    },
+    {
       "id": "5nSzmOGQRfQ",
       "title": "\"Казачка\", новая авторская песня Ники Моисеевой @nikamoiseeva",
       "type": "shorts",
@@ -2614,16 +2624,6 @@
       "views": 1188,
       "likes": 17,
       "url": "https://www.youtube.com/shorts/5nSzmOGQRfQ"
-    },
-    {
-      "id": "nGBxKsNp_aM",
-      "title": "Why Do You Cry - Thomas Anders | кавер - Ника Моисеева | @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 60,
-      "published_at": "2026-05-20T06:34:41Z",
-      "views": 1188,
-      "likes": 19,
-      "url": "https://www.youtube.com/shorts/nGBxKsNp_aM"
     },
     {
       "id": "mMSFfPBwb-g",
@@ -2886,6 +2886,16 @@
       "url": "https://www.youtube.com/shorts/hOqItOixbGc"
     },
     {
+      "id": "93GxWauL1Js",
+      "title": "Бесприданница - Dead Blonde; кавер - Ника Моисеева | @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 53,
+      "published_at": "2026-04-08T04:00:15Z",
+      "views": 1135,
+      "likes": 96,
+      "url": "https://www.youtube.com/shorts/93GxWauL1Js"
+    },
+    {
       "id": "1lUUqS4-aTQ",
       "title": "Кто-то ещё помнит? Предлагайте свой вариант в комментариях 🙏 #music #музыка #ностальгия #играслов",
       "type": "shorts",
@@ -2894,16 +2904,6 @@
       "views": 1134,
       "likes": 19,
       "url": "https://www.youtube.com/shorts/1lUUqS4-aTQ"
-    },
-    {
-      "id": "93GxWauL1Js",
-      "title": "Бесприданница - Dead Blonde; кавер - Ника Моисеева | @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 53,
-      "published_at": "2026-04-08T04:00:15Z",
-      "views": 1134,
-      "likes": 95,
-      "url": "https://www.youtube.com/shorts/93GxWauL1Js"
     },
     {
       "id": "LNwrPy_CTiM",
@@ -3126,6 +3126,16 @@
       "url": "https://www.youtube.com/shorts/QYbEz-vpbe0"
     },
     {
+      "id": "Ci5UDzuswJI",
+      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-11-05T09:07:03Z",
+      "views": 1111,
+      "likes": 48,
+      "url": "https://www.youtube.com/shorts/Ci5UDzuswJI"
+    },
+    {
       "id": "GCxBCcWrKfU",
       "title": "Ника Моисеева - Люли (релиз 13.02.26) #музыка #рекомендации #shortsНика Моисеева",
       "type": "shorts",
@@ -3134,16 +3144,6 @@
       "views": 1111,
       "likes": 19,
       "url": "https://www.youtube.com/shorts/GCxBCcWrKfU"
-    },
-    {
-      "id": "Ci5UDzuswJI",
-      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-11-05T09:07:03Z",
-      "views": 1109,
-      "likes": 47,
-      "url": "https://www.youtube.com/shorts/Ci5UDzuswJI"
     },
     {
       "id": "p-WDQfBZDUM",
@@ -3176,6 +3176,16 @@
       "url": "https://www.youtube.com/shorts/kS9RzdY96-c"
     },
     {
+      "id": "Z-weBY6CmJA",
+      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-11-11T07:00:16Z",
+      "views": 1100,
+      "likes": 46,
+      "url": "https://www.youtube.com/shorts/Z-weBY6CmJA"
+    },
+    {
       "id": "Ej9GQxhxM7s",
       "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
       "type": "shorts",
@@ -3184,16 +3194,6 @@
       "views": 1099,
       "likes": 39,
       "url": "https://www.youtube.com/shorts/Ej9GQxhxM7s"
-    },
-    {
-      "id": "Z-weBY6CmJA",
-      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-11-11T07:00:16Z",
-      "views": 1098,
-      "likes": 46,
-      "url": "https://www.youtube.com/shorts/Z-weBY6CmJA"
     },
     {
       "id": "Az2F4-R1D0U",
@@ -3286,6 +3286,16 @@
       "url": "https://www.youtube.com/shorts/VvFfNrmlZrU"
     },
     {
+      "id": "7_RAg5A6EI8",
+      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-11-13T13:50:32Z",
+      "views": 1090,
+      "likes": 27,
+      "url": "https://www.youtube.com/shorts/7_RAg5A6EI8"
+    },
+    {
       "id": "0CYBkVJfpkA",
       "title": "А какой клип прикольный 🙈 Почувствовали тот самый вайб из Vice City?🌆 #музыка #gta #gta6 #ностальгия",
       "type": "shorts",
@@ -3296,14 +3306,14 @@
       "url": "https://www.youtube.com/shorts/0CYBkVJfpkA"
     },
     {
-      "id": "7_RAg5A6EI8",
-      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
+      "id": "IdEms4RiJpg",
+      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
       "type": "shorts",
       "duration_sec": 17,
-      "published_at": "2026-11-13T13:50:32Z",
+      "published_at": "2026-10-20T11:57:03Z",
       "views": 1089,
-      "likes": 27,
-      "url": "https://www.youtube.com/shorts/7_RAg5A6EI8"
+      "likes": 56,
+      "url": "https://www.youtube.com/shorts/IdEms4RiJpg"
     },
     {
       "id": "ZKvIJTYicEs",
@@ -3324,16 +3334,6 @@
       "views": 1089,
       "likes": 85,
       "url": "https://www.youtube.com/shorts/LBdXlnTJCao"
-    },
-    {
-      "id": "IdEms4RiJpg",
-      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-10-20T11:57:03Z",
-      "views": 1088,
-      "likes": 56,
-      "url": "https://www.youtube.com/shorts/IdEms4RiJpg"
     },
     {
       "id": "p7qL6IRLvZI",
@@ -3366,6 +3366,16 @@
       "url": "https://www.youtube.com/shorts/s5SiVoB39xA"
     },
     {
+      "id": "C0uxh9ffe4s",
+      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
+      "type": "shorts",
+      "duration_sec": 15,
+      "published_at": "2026-10-15T15:53:28Z",
+      "views": 1087,
+      "likes": 61,
+      "url": "https://www.youtube.com/shorts/C0uxh9ffe4s"
+    },
+    {
       "id": "N4MIzz3Ii38",
       "title": "\"Казачка\", новый хит Ники Моисеевой, уже доступен на всех музыкальных площадках 🔥 @nikamoiseeva",
       "type": "shorts",
@@ -3376,14 +3386,14 @@
       "url": "https://www.youtube.com/shorts/N4MIzz3Ii38"
     },
     {
-      "id": "C0uxh9ffe4s",
-      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
+      "id": "OXgBLQG6Tto",
+      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
       "type": "shorts",
-      "duration_sec": 15,
-      "published_at": "2026-10-15T15:53:28Z",
-      "views": 1086,
-      "likes": 61,
-      "url": "https://www.youtube.com/shorts/C0uxh9ffe4s"
+      "duration_sec": 17,
+      "published_at": "2026-11-09T13:14:28Z",
+      "views": 1085,
+      "likes": 43,
+      "url": "https://www.youtube.com/shorts/OXgBLQG6Tto"
     },
     {
       "id": "WuMtELPmJ4k",
@@ -3411,8 +3421,8 @@
       "type": "shorts",
       "duration_sec": 35,
       "published_at": "2026-11-10T03:57:48Z",
-      "views": 1081,
-      "likes": 25,
+      "views": 1082,
+      "likes": 26,
       "url": "https://www.youtube.com/shorts/odwJRcY563E"
     },
     {
@@ -3464,16 +3474,6 @@
       "views": 1075,
       "likes": 19,
       "url": "https://www.youtube.com/shorts/ux0U7x-p-XI"
-    },
-    {
-      "id": "OXgBLQG6Tto",
-      "title": "Удивительно, что новый трек Ники помог попасть в рекомендации старой песне «Василёк» 🤭",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-11-09T13:14:28Z",
-      "views": 1073,
-      "likes": 43,
-      "url": "https://www.youtube.com/shorts/OXgBLQG6Tto"
     },
     {
       "id": "hra75s0E38s",
@@ -3842,7 +3842,7 @@
       "duration_sec": 10,
       "published_at": "2026-11-29T14:56:34Z",
       "views": 1033,
-      "likes": 18,
+      "likes": 19,
       "url": "https://www.youtube.com/shorts/fpQVK2aFGCI"
     },
     {
@@ -3881,7 +3881,7 @@
       "type": "shorts",
       "duration_sec": 50,
       "published_at": "2026-11-03T13:37:22Z",
-      "views": 1022,
+      "views": 1023,
       "likes": 17,
       "url": "https://www.youtube.com/shorts/UzXz95-abCQ"
     },
@@ -3911,8 +3911,8 @@
       "type": "shorts",
       "duration_sec": 17,
       "published_at": "2026-11-06T06:36:56Z",
-      "views": 1018,
-      "likes": 55,
+      "views": 1020,
+      "likes": 56,
       "url": "https://www.youtube.com/shorts/Ls75WqKem7o"
     },
     {
@@ -3946,6 +3946,16 @@
       "url": "https://www.youtube.com/shorts/7KTZ-4Vu_WQ"
     },
     {
+      "id": "O5r-fuI5Wws",
+      "title": "«Когда цвели сады» - Анна Герман | Кавер - Ника Моисеева @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 60,
+      "published_at": "2026-08-09T19:46:15Z",
+      "views": 1008,
+      "likes": 67,
+      "url": "https://www.youtube.com/shorts/O5r-fuI5Wws"
+    },
+    {
       "id": "ziV00bil8B4",
       "title": "УЖЕ ДОСТУПНО НА ВСЕХ МУЗЫКАЛЬНЫХ ПЛОЩАДКАХ! Ника Моисеева - Люли #shorts #рекомендации #топ #тренд",
       "type": "shorts",
@@ -3954,16 +3964,6 @@
       "views": 1008,
       "likes": 28,
       "url": "https://www.youtube.com/shorts/ziV00bil8B4"
-    },
-    {
-      "id": "O5r-fuI5Wws",
-      "title": "«Когда цвели сады» - Анна Герман | Кавер - Ника Моисеева @nikamoiseeva",
-      "type": "shorts",
-      "duration_sec": 60,
-      "published_at": "2026-08-09T19:46:15Z",
-      "views": 1007,
-      "likes": 67,
-      "url": "https://www.youtube.com/shorts/O5r-fuI5Wws"
     },
     {
       "id": "K4lKXdHzYQc",
@@ -4081,7 +4081,7 @@
       "type": "shorts",
       "duration_sec": 32,
       "published_at": "2026-04-28T20:30:22Z",
-      "views": 984,
+      "views": 985,
       "likes": 30,
       "url": "https://www.youtube.com/shorts/74nlb22CziY"
     },
@@ -4101,8 +4101,8 @@
       "type": "shorts",
       "duration_sec": 10,
       "published_at": "2026-11-29T11:31:52Z",
-      "views": 978,
-      "likes": 22,
+      "views": 980,
+      "likes": 23,
       "url": "https://www.youtube.com/shorts/BlHe-hQ9HJo"
     },
     {
@@ -4136,6 +4136,16 @@
       "url": "https://www.youtube.com/shorts/6UwGrY9zeGU"
     },
     {
+      "id": "_Zpfd60X0uo",
+      "title": "Ника Моисеева - Ласточка (авторская) | @nikamoiseeva | памятная нарезка релиза Ласточки 🦅",
+      "type": "horizontal",
+      "duration_sec": 292,
+      "published_at": "2026-05-31T14:51:26Z",
+      "views": 976,
+      "likes": 46,
+      "url": "https://www.youtube.com/watch?v=_Zpfd60X0uo"
+    },
+    {
       "id": "SXG9frC7fMc",
       "title": "Джованна - Enrasta; кавер - Ника Моисеева @nikamoiseeva",
       "type": "shorts",
@@ -4164,16 +4174,6 @@
       "views": 975,
       "likes": 41,
       "url": "https://www.youtube.com/shorts/ouu9PCZYzvk"
-    },
-    {
-      "id": "_Zpfd60X0uo",
-      "title": "Ника Моисеева - Ласточка (авторская) | @nikamoiseeva | памятная нарезка релиза Ласточки 🦅",
-      "type": "horizontal",
-      "duration_sec": 292,
-      "published_at": "2026-05-31T14:51:26Z",
-      "views": 975,
-      "likes": 46,
-      "url": "https://www.youtube.com/watch?v=_Zpfd60X0uo"
     },
     {
       "id": "XdohvUgi-UI",
@@ -4961,7 +4961,7 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-04-21T07:03:13Z",
-      "views": 790,
+      "views": 791,
       "likes": 43,
       "url": "https://www.youtube.com/shorts/OyZEVuqqWg8"
     },
@@ -5006,6 +5006,16 @@
       "url": "https://www.youtube.com/shorts/zPsmFbaBG-4"
     },
     {
+      "id": "junXhszZq58",
+      "title": "А вы знали об этом? #переводпесни #ностальгия #музыка #music #saraperchetiamo",
+      "type": "shorts",
+      "duration_sec": 44,
+      "published_at": "2026-12-01T20:04:09Z",
+      "views": 774,
+      "likes": 28,
+      "url": "https://www.youtube.com/shorts/junXhszZq58"
+    },
+    {
       "id": "5PtSyCvNhUc",
       "title": "УЖЕ ДОСТУПНО НА ВСЕХ МУЗЫКАЛЬНЫХ ПЛОЩАДКАХ! Ника Моисеева - Люли #shorts #рекомендации #топ #тренд",
       "type": "shorts",
@@ -5014,16 +5024,6 @@
       "views": 774,
       "likes": 39,
       "url": "https://www.youtube.com/shorts/5PtSyCvNhUc"
-    },
-    {
-      "id": "junXhszZq58",
-      "title": "А вы знали об этом? #переводпесни #ностальгия #музыка #music #saraperchetiamo",
-      "type": "shorts",
-      "duration_sec": 44,
-      "published_at": "2026-12-01T20:04:09Z",
-      "views": 773,
-      "likes": 28,
-      "url": "https://www.youtube.com/shorts/junXhszZq58"
     },
     {
       "id": "6JG0E5XiGDM",
@@ -5126,6 +5126,16 @@
       "url": "https://www.youtube.com/shorts/OskkOQHRzAk"
     },
     {
+      "id": "NcWlw9XyizU",
+      "title": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня?",
+      "type": "shorts",
+      "duration_sec": 10,
+      "published_at": "2026-11-28T11:14:46Z",
+      "views": 738,
+      "likes": 30,
+      "url": "https://www.youtube.com/shorts/NcWlw9XyizU"
+    },
+    {
       "id": "RD18Amkkzgs",
       "title": "Ника Моисеева - Казачка (авторская) ‪@nikamoiseeva",
       "type": "shorts",
@@ -5134,16 +5144,6 @@
       "views": 737,
       "likes": 36,
       "url": "https://www.youtube.com/shorts/RD18Amkkzgs"
-    },
-    {
-      "id": "NcWlw9XyizU",
-      "title": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня?",
-      "type": "shorts",
-      "duration_sec": 10,
-      "published_at": "2026-11-28T11:14:46Z",
-      "views": 734,
-      "likes": 31,
-      "url": "https://www.youtube.com/shorts/NcWlw9XyizU"
     },
     {
       "id": "rRROimF1Aew",
@@ -5261,7 +5261,7 @@
       "type": "shorts",
       "duration_sec": 61,
       "published_at": "2026-04-27T17:27:48Z",
-      "views": 650,
+      "views": 651,
       "likes": 20,
       "url": "https://www.youtube.com/shorts/qkqb9qKxwfk"
     },
@@ -5301,7 +5301,7 @@
       "type": "shorts",
       "duration_sec": 23,
       "published_at": "2026-06-02T03:00:14Z",
-      "views": 620,
+      "views": 621,
       "likes": 52,
       "url": "https://www.youtube.com/shorts/RlZ6yovpFIE"
     },
@@ -5332,7 +5332,7 @@
       "duration_sec": 10,
       "published_at": "2026-11-30T04:39:12Z",
       "views": 596,
-      "likes": 25,
+      "likes": 24,
       "url": "https://www.youtube.com/shorts/kPMrycgYEIY"
     },
     {
@@ -5366,6 +5366,16 @@
       "url": "https://www.youtube.com/shorts/0gLPkcVylDE"
     },
     {
+      "id": "2hd3S3Dbe9o",
+      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
+      "type": "shorts",
+      "duration_sec": 17,
+      "published_at": "2026-10-19T13:32:30Z",
+      "views": 565,
+      "likes": 53,
+      "url": "https://www.youtube.com/shorts/2hd3S3Dbe9o"
+    },
+    {
       "id": "AY7UwEpA6O4",
       "title": "Ника Моисеева - Ласточка, скоро на всех музыкальных площадках #релиз #песня #скоро #рекомендации",
       "type": "shorts",
@@ -5374,16 +5384,6 @@
       "views": 564,
       "likes": 13,
       "url": "https://www.youtube.com/shorts/AY7UwEpA6O4"
-    },
-    {
-      "id": "2hd3S3Dbe9o",
-      "title": "Покажу вам кусочек нового трека Ники Моисеевой - «Парень удалой». 🕺🔥",
-      "type": "shorts",
-      "duration_sec": 17,
-      "published_at": "2026-10-19T13:32:30Z",
-      "views": 562,
-      "likes": 53,
-      "url": "https://www.youtube.com/shorts/2hd3S3Dbe9o"
     },
     {
       "id": "Da9yLa9LI-0",
@@ -5451,7 +5451,7 @@
       "type": "horizontal",
       "duration_sec": 216,
       "published_at": "2026-04-06T07:57:24Z",
-      "views": 524,
+      "views": 525,
       "likes": 19,
       "url": "https://www.youtube.com/watch?v=0gsnvjJvHag"
     },
@@ -5551,8 +5551,8 @@
       "type": "shorts",
       "duration_sec": 55,
       "published_at": "2026-12-11T09:42:14Z",
-      "views": 444,
-      "likes": 21,
+      "views": 456,
+      "likes": 23,
       "url": "https://www.youtube.com/shorts/7sJsZrpTGHc"
     },
     {
@@ -5641,7 +5641,7 @@
       "type": "horizontal",
       "duration_sec": 267,
       "published_at": "2026-06-14T11:26:21Z",
-      "views": 385,
+      "views": 386,
       "likes": 16,
       "url": "https://www.youtube.com/watch?v=0oeou4UaA4Y"
     },
@@ -5836,6 +5836,16 @@
       "url": "https://www.youtube.com/watch?v=gDJckHyLhz0"
     },
     {
+      "id": "6w2tK48Utvs",
+      "title": "@nikamoiseeva  «Il tempo se ne va» ,перевод, смысл песни ❤️",
+      "type": "shorts",
+      "duration_sec": 55,
+      "published_at": "2026-12-10T08:37:29Z",
+      "views": 281,
+      "likes": 16,
+      "url": "https://www.youtube.com/shorts/6w2tK48Utvs"
+    },
+    {
       "id": "ydAmAx-E4RI",
       "title": "Удивительно, что мой новый трек помог попасть в рекомендации старой песни «Василёк» 🤭",
       "type": "shorts",
@@ -5861,7 +5871,7 @@
       "type": "horizontal",
       "duration_sec": 214,
       "published_at": "2026-06-07T12:23:25Z",
-      "views": 276,
+      "views": 277,
       "likes": 21,
       "url": "https://www.youtube.com/watch?v=5ezi8h0DCTw"
     },
@@ -5881,19 +5891,9 @@
       "type": "horizontal",
       "duration_sec": 184,
       "published_at": "2026-08-24T15:01:46Z",
-      "views": 271,
+      "views": 272,
       "likes": 21,
       "url": "https://www.youtube.com/watch?v=xIY8h_NmDT0"
-    },
-    {
-      "id": "6w2tK48Utvs",
-      "title": "@nikamoiseeva  «Il tempo se ne va» ,перевод, смысл песни ❤️",
-      "type": "shorts",
-      "duration_sec": 55,
-      "published_at": "2026-12-10T08:37:29Z",
-      "views": 268,
-      "likes": 16,
-      "url": "https://www.youtube.com/shorts/6w2tK48Utvs"
     },
     {
       "id": "SUVJBTQrySM",
@@ -5951,7 +5951,7 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-11-05T15:14:57Z",
-      "views": 234,
+      "views": 238,
       "likes": 24,
       "url": "https://www.youtube.com/shorts/jT13Wuuo67E"
     },
@@ -5976,6 +5976,16 @@
       "url": "https://www.youtube.com/shorts/NnQJv6EWATw"
     },
     {
+      "id": "vD9FAEVeKa8",
+      "title": "Знаешь ли ты - МакSим | Кавер: Ника Моисеева",
+      "type": "shorts",
+      "duration_sec": 61,
+      "published_at": "2026-12-19T11:28:58Z",
+      "views": 228,
+      "likes": 16,
+      "url": "https://www.youtube.com/shorts/vD9FAEVeKa8"
+    },
+    {
       "id": "9JthZPi9wpU",
       "title": "‪@nikamoiseeva  #казачка #песня #рек #aiart #aivideo #никамоисеева #nikamoiseeva",
       "type": "shorts",
@@ -5994,16 +6004,6 @@
       "views": 213,
       "likes": 13,
       "url": "https://www.youtube.com/watch?v=5-1Qx3a9VeI"
-    },
-    {
-      "id": "vD9FAEVeKa8",
-      "title": "Знаешь ли ты - МакSим | Кавер: Ника Моисеева",
-      "type": "shorts",
-      "duration_sec": 61,
-      "published_at": "2026-12-19T11:28:58Z",
-      "views": 212,
-      "likes": 15,
-      "url": "https://www.youtube.com/shorts/vD9FAEVeKa8"
     },
     {
       "id": "vavfH095crc",
@@ -6076,6 +6076,16 @@
       "url": "https://www.youtube.com/shorts/5qYb3UceP2Q"
     },
     {
+      "id": "kMg370cmYS0",
+      "title": "Ирина Понаровская - Рябиновые бусы | кавер - Ника Моисеева | @nikamoiseeva ",
+      "type": "horizontal",
+      "duration_sec": 237,
+      "published_at": "2026-06-13T04:19:30Z",
+      "views": 164,
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=kMg370cmYS0"
+    },
+    {
       "id": "ZQj6AetZo1E",
       "title": "Прекрасное далеко - Ника Моисеева (кавер) @nikamoiseeva ",
       "type": "shorts",
@@ -6084,16 +6094,6 @@
       "views": 164,
       "likes": 8,
       "url": "https://www.youtube.com/shorts/ZQj6AetZo1E"
-    },
-    {
-      "id": "kMg370cmYS0",
-      "title": "Ирина Понаровская - Рябиновые бусы | кавер - Ника Моисеева | @nikamoiseeva ",
-      "type": "horizontal",
-      "duration_sec": 237,
-      "published_at": "2026-06-13T04:19:30Z",
-      "views": 163,
-      "likes": 13,
-      "url": "https://www.youtube.com/watch?v=kMg370cmYS0"
     },
     {
       "id": "f0RkS4yEXXs",
@@ -6121,7 +6121,7 @@
       "type": "shorts",
       "duration_sec": 60,
       "published_at": "2026-12-03T08:35:43Z",
-      "views": 161,
+      "views": 162,
       "likes": 12,
       "url": "https://www.youtube.com/shorts/h9PaUSf_TZ8"
     },
@@ -6171,9 +6171,19 @@
       "type": "shorts",
       "duration_sec": 36,
       "published_at": "2026-12-16T16:57:47Z",
-      "views": 147,
+      "views": 149,
       "likes": 10,
       "url": "https://www.youtube.com/shorts/IV7aHHH4V_Y"
+    },
+    {
+      "id": "BHf0qMis9Ko",
+      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас!",
+      "type": "shorts",
+      "duration_sec": 26,
+      "published_at": "2026-12-05T20:35:58Z",
+      "views": 148,
+      "likes": 20,
+      "url": "https://www.youtube.com/shorts/BHf0qMis9Ko"
     },
     {
       "id": "RSC1smWyseY",
@@ -6181,8 +6191,8 @@
       "type": "horizontal",
       "duration_sec": 269,
       "published_at": "2026-12-08T17:57:47Z",
-      "views": 143,
-      "likes": 7,
+      "views": 146,
+      "likes": 8,
       "url": "https://www.youtube.com/watch?v=RSC1smWyseY"
     },
     {
@@ -6206,22 +6216,12 @@
       "url": "https://www.youtube.com/shorts/aT6OSEyljyE"
     },
     {
-      "id": "BHf0qMis9Ko",
-      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас!",
-      "type": "shorts",
-      "duration_sec": 26,
-      "published_at": "2026-12-05T20:35:58Z",
-      "views": 138,
-      "likes": 18,
-      "url": "https://www.youtube.com/shorts/BHf0qMis9Ko"
-    },
-    {
       "id": "vq7ulilGaCU",
       "title": "Ника Моисеева - То не вечер ветку клонит («Лучина») | Кавер ",
       "type": "horizontal",
       "duration_sec": 249,
       "published_at": "2026-11-23T06:21:53Z",
-      "views": 137,
+      "views": 138,
       "likes": 14,
       "url": "https://www.youtube.com/watch?v=vq7ulilGaCU"
     },
@@ -6241,9 +6241,19 @@
       "type": "shorts",
       "duration_sec": 26,
       "published_at": "2026-12-06T06:43:49Z",
-      "views": 131,
+      "views": 132,
       "likes": 17,
       "url": "https://www.youtube.com/shorts/PMnAxPADJ7U"
+    },
+    {
+      "id": "FDeMyT4Rfk4",
+      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
+      "type": "shorts",
+      "duration_sec": 26,
+      "published_at": "2026-12-03T04:43:39Z",
+      "views": 130,
+      "likes": 14,
+      "url": "https://www.youtube.com/shorts/FDeMyT4Rfk4"
     },
     {
       "id": "KQcth08hilY",
@@ -6256,14 +6266,14 @@
       "url": "https://www.youtube.com/watch?v=KQcth08hilY"
     },
     {
-      "id": "FDeMyT4Rfk4",
-      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
+      "id": "eVwRvCw_aR4",
+      "title": "#никамоисеева #twitch «Малиновка» @nikamoiseeva",
       "type": "shorts",
-      "duration_sec": 26,
-      "published_at": "2026-12-03T04:43:39Z",
-      "views": 128,
-      "likes": 14,
-      "url": "https://www.youtube.com/shorts/FDeMyT4Rfk4"
+      "duration_sec": 56,
+      "published_at": "2026-12-06T07:15:43Z",
+      "views": 126,
+      "likes": 19,
+      "url": "https://www.youtube.com/shorts/eVwRvCw_aR4"
     },
     {
       "id": "ps4S7lU6I7M",
@@ -6276,6 +6286,16 @@
       "url": "https://www.youtube.com/watch?v=ps4S7lU6I7M"
     },
     {
+      "id": "myrUcBpsqdU",
+      "title": "Игорь Тальков - Чистые пруды | Кавер: Ника Моисеева @nikamoiseeva ",
+      "type": "horizontal",
+      "duration_sec": 340,
+      "published_at": "2026-11-21T06:07:47Z",
+      "views": 122,
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=myrUcBpsqdU"
+    },
+    {
       "id": "obuy3gWAbdU",
       "title": "Елена Камбурова - Разлука; Кавер -  Софья Щукина | ‪@sofushkasun  | Песня рейду 🫠",
       "type": "shorts",
@@ -6284,16 +6304,6 @@
       "views": 121,
       "likes": 10,
       "url": "https://www.youtube.com/shorts/obuy3gWAbdU"
-    },
-    {
-      "id": "myrUcBpsqdU",
-      "title": "Игорь Тальков - Чистые пруды | Кавер: Ника Моисеева @nikamoiseeva ",
-      "type": "horizontal",
-      "duration_sec": 340,
-      "published_at": "2026-11-21T06:07:47Z",
-      "views": 120,
-      "likes": 11,
-      "url": "https://www.youtube.com/watch?v=myrUcBpsqdU"
     },
     {
       "id": "hRd-eHX_aZI",
@@ -6326,14 +6336,14 @@
       "url": "https://www.youtube.com/watch?v=he1qduJdKOY"
     },
     {
-      "id": "eVwRvCw_aR4",
-      "title": "#никамоисеева #twitch «Малиновка» @nikamoiseeva",
+      "id": "1dyyJ4Z0zRg",
+      "title": "@nikamoiseeva «Самара городок» напела А капелла #никамоисеева #акапела",
       "type": "shorts",
-      "duration_sec": 56,
-      "published_at": "2026-12-06T07:15:43Z",
-      "views": 112,
-      "likes": 18,
-      "url": "https://www.youtube.com/shorts/eVwRvCw_aR4"
+      "duration_sec": 29,
+      "published_at": "2026-12-07T11:01:07Z",
+      "views": 114,
+      "likes": 19,
+      "url": "https://www.youtube.com/shorts/1dyyJ4Z0zRg"
     },
     {
       "id": "3MADEnEVQjc",
@@ -6366,6 +6376,26 @@
       "url": "https://www.youtube.com/watch?v=eHVObAA9l3A"
     },
     {
+      "id": "YSoL5tNhzt4",
+      "title": "Ника Моисеева #вэтотдень #никамоисеева",
+      "type": "shorts",
+      "duration_sec": 133,
+      "published_at": "2026-12-04T11:52:32Z",
+      "views": 108,
+      "likes": 11,
+      "url": "https://www.youtube.com/shorts/YSoL5tNhzt4"
+    },
+    {
+      "id": "xu54ZOUXUBE",
+      "title": "Ника Моисеева - Птица счастья завтрашнего дня (кавер) @nikamoiseeva ",
+      "type": "shorts",
+      "duration_sec": 133,
+      "published_at": "2026-10-27T12:27:27Z",
+      "views": 108,
+      "likes": 7,
+      "url": "https://www.youtube.com/shorts/xu54ZOUXUBE"
+    },
+    {
       "id": "Q4Ovd5KfpdE",
       "title": "Там нет меня - Севара; кавер - Ника Моисеева @nikamoiseeva ",
       "type": "shorts",
@@ -6396,16 +6426,6 @@
       "url": "https://www.youtube.com/watch?v=j7qSgbVxzzI"
     },
     {
-      "id": "xu54ZOUXUBE",
-      "title": "Ника Моисеева - Птица счастья завтрашнего дня (кавер) @nikamoiseeva ",
-      "type": "shorts",
-      "duration_sec": 133,
-      "published_at": "2026-10-27T12:27:27Z",
-      "views": 106,
-      "likes": 7,
-      "url": "https://www.youtube.com/shorts/xu54ZOUXUBE"
-    },
-    {
       "id": "9JyrlTwOJ90",
       "title": "\"Казачка\", новый хит Ники Моисеевой, уже доступен на всех музыкальных площадках 🔥@nikamoiseeva",
       "type": "shorts",
@@ -6416,23 +6436,13 @@
       "url": "https://www.youtube.com/shorts/9JyrlTwOJ90"
     },
     {
-      "id": "1dyyJ4Z0zRg",
-      "title": "@nikamoiseeva «Самара городок» напела А капелла #никамоисеева #акапела",
-      "type": "shorts",
-      "duration_sec": 29,
-      "published_at": "2026-12-07T11:01:07Z",
-      "views": 105,
-      "likes": 19,
-      "url": "https://www.youtube.com/shorts/1dyyJ4Z0zRg"
-    },
-    {
       "id": "UrBiKPGL2BA",
       "title": "За камень - Кукуруза; кавер - Даша Репина | @DariRepina  | Песня рейду 🫠",
       "type": "horizontal",
       "duration_sec": 266,
       "published_at": "2026-04-08T13:07:29Z",
-      "views": 104,
-      "likes": 3,
+      "views": 105,
+      "likes": 4,
       "url": "https://www.youtube.com/watch?v=UrBiKPGL2BA"
     },
     {
@@ -6441,19 +6451,9 @@
       "type": "shorts",
       "duration_sec": 61,
       "published_at": "2026-12-06T07:43:14Z",
-      "views": 101,
+      "views": 103,
       "likes": 17,
       "url": "https://www.youtube.com/shorts/EQgbaA267Sw"
-    },
-    {
-      "id": "YSoL5tNhzt4",
-      "title": "Ника Моисеева #вэтотдень #никамоисеева",
-      "type": "shorts",
-      "duration_sec": 133,
-      "published_at": "2026-12-04T11:52:32Z",
-      "views": 100,
-      "likes": 11,
-      "url": "https://www.youtube.com/shorts/YSoL5tNhzt4"
     },
     {
       "id": "1U4PJ3XbhAA",
@@ -6476,6 +6476,16 @@
       "url": "https://www.youtube.com/watch?v=tJoID6sfe6w"
     },
     {
+      "id": "jzbkQVV4fw4",
+      "title": "Арсен Шахунц - Девочка, стопКавер: Ника Моисеева #никамоисеева #девочкастоп #кавер #рек #музыка",
+      "type": "horizontal",
+      "duration_sec": 225,
+      "published_at": "2026-11-15T07:46:26Z",
+      "views": 95,
+      "likes": 14,
+      "url": "https://www.youtube.com/watch?v=jzbkQVV4fw4"
+    },
+    {
       "id": "EX4JfK8Bo0E",
       "title": "Спела на стриме, Ника Моисеева - Мама Люба (кавер, полная версия) ",
       "type": "horizontal",
@@ -6484,16 +6494,6 @@
       "views": 95,
       "likes": 9,
       "url": "https://www.youtube.com/watch?v=EX4JfK8Bo0E"
-    },
-    {
-      "id": "jzbkQVV4fw4",
-      "title": "Арсен Шахунц - Девочка, стопКавер: Ника Моисеева #никамоисеева #девочкастоп #кавер #рек #музыка",
-      "type": "horizontal",
-      "duration_sec": 225,
-      "published_at": "2026-11-15T07:46:26Z",
-      "views": 94,
-      "likes": 14,
-      "url": "https://www.youtube.com/watch?v=jzbkQVV4fw4"
     },
     {
       "id": "1My555vV-mk",
@@ -6506,6 +6506,26 @@
       "url": "https://www.youtube.com/shorts/1My555vV-mk"
     },
     {
+      "id": "4IQ5W56ubPo",
+      "title": "Why Do You Cry - Thomas Anders | кавер - Ника Моисеева @nikamoiseeva ",
+      "type": "shorts",
+      "duration_sec": 157,
+      "published_at": "2026-05-20T09:00:06Z",
+      "views": 93,
+      "likes": 8,
+      "url": "https://www.youtube.com/shorts/4IQ5W56ubPo"
+    },
+    {
+      "id": "8KFZjGTHeVU",
+      "title": "Душа болит - Михаил Шуфутинский | Кавер: Ника Моисеева @nikamoiseeva",
+      "type": "shorts",
+      "duration_sec": 46,
+      "published_at": "2026-12-08T08:22:19Z",
+      "views": 92,
+      "likes": 17,
+      "url": "https://www.youtube.com/shorts/8KFZjGTHeVU"
+    },
+    {
       "id": "-lubmvTDqAo",
       "title": "Софья Щукина @sofushkasun  - Соловей (авторская) | Песня рейду 🫠",
       "type": "horizontal",
@@ -6516,16 +6536,6 @@
       "url": "https://www.youtube.com/watch?v=-lubmvTDqAo"
     },
     {
-      "id": "4IQ5W56ubPo",
-      "title": "Why Do You Cry - Thomas Anders | кавер - Ника Моисеева @nikamoiseeva ",
-      "type": "shorts",
-      "duration_sec": 157,
-      "published_at": "2026-05-20T09:00:06Z",
-      "views": 92,
-      "likes": 8,
-      "url": "https://www.youtube.com/shorts/4IQ5W56ubPo"
-    },
-    {
       "id": "mzI38rR5P4Q",
       "title": "Шопен - Елена Ваенга; кавер - Ника Моисеева ",
       "type": "shorts",
@@ -6534,6 +6544,16 @@
       "views": 92,
       "likes": 6,
       "url": "https://www.youtube.com/shorts/mzI38rR5P4Q"
+    },
+    {
+      "id": "gf6q3deo-e8",
+      "title": "Кольцо - Согдиана, Abdulkarim | Кавер - Ника Моисеева ‪@nikamoiseeva ",
+      "type": "shorts",
+      "duration_sec": 217,
+      "published_at": "2026-08-14T10:01:01Z",
+      "views": 91,
+      "likes": 6,
+      "url": "https://www.youtube.com/shorts/gf6q3deo-e8"
     },
     {
       "id": "-xOdf7WGrpo",
@@ -6556,16 +6576,6 @@
       "url": "https://www.youtube.com/shorts/1VygYcAaJRQ"
     },
     {
-      "id": "gf6q3deo-e8",
-      "title": "Кольцо - Согдиана, Abdulkarim | Кавер - Ника Моисеева ‪@nikamoiseeva ",
-      "type": "shorts",
-      "duration_sec": 217,
-      "published_at": "2026-08-14T10:01:01Z",
-      "views": 90,
-      "likes": 6,
-      "url": "https://www.youtube.com/shorts/gf6q3deo-e8"
-    },
-    {
       "id": "2b-SHtIfxSI",
       "title": "Птичка - HammAli & Navai; кавер - Ника Моисеева | @nikamoiseeva ",
       "type": "horizontal",
@@ -6576,14 +6586,14 @@
       "url": "https://www.youtube.com/watch?v=2b-SHtIfxSI"
     },
     {
-      "id": "8KFZjGTHeVU",
-      "title": "Душа болит - Михаил Шуфутинский | Кавер: Ника Моисеева @nikamoiseeva",
+      "id": "9HCvjLliSaE",
+      "title": "@nikamoiseeva  «Фантазёр» #никамоисеева #кавер #фантазер #shorts #twitch",
       "type": "shorts",
-      "duration_sec": 46,
-      "published_at": "2026-12-08T08:22:19Z",
+      "duration_sec": 61,
+      "published_at": "2026-12-10T08:41:45Z",
       "views": 89,
-      "likes": 17,
-      "url": "https://www.youtube.com/shorts/8KFZjGTHeVU"
+      "likes": 16,
+      "url": "https://www.youtube.com/shorts/9HCvjLliSaE"
     },
     {
       "id": "Dcz6s_lEUrk",
@@ -6596,14 +6606,14 @@
       "url": "https://www.youtube.com/shorts/Dcz6s_lEUrk"
     },
     {
-      "id": "9HCvjLliSaE",
-      "title": "@nikamoiseeva  «Фантазёр» #никамоисеева #кавер #фантазер #shorts #twitch",
+      "id": "DHHIC5Q1fbo",
+      "title": "@nikamoiseeva  «Карандаши» #shorts #twitch",
       "type": "shorts",
-      "duration_sec": 61,
-      "published_at": "2026-12-10T08:41:45Z",
+      "duration_sec": 60,
+      "published_at": "2026-12-12T08:20:22Z",
       "views": 86,
-      "likes": 16,
-      "url": "https://www.youtube.com/shorts/9HCvjLliSaE"
+      "likes": 15,
+      "url": "https://www.youtube.com/shorts/DHHIC5Q1fbo"
     },
     {
       "id": "ITx5nw8eeLE",
@@ -6626,6 +6636,16 @@
       "url": "https://www.youtube.com/shorts/XAfCnJYBA1o"
     },
     {
+      "id": "Dt0EgrjVnlc",
+      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
+      "type": "shorts",
+      "duration_sec": 26,
+      "published_at": "2026-12-04T07:15:16Z",
+      "views": 82,
+      "likes": 18,
+      "url": "https://www.youtube.com/shorts/Dt0EgrjVnlc"
+    },
+    {
       "id": "w6cahpNqI5U",
       "title": "Elissa | ПРОХОЖДЕНИЕ HALF LIFE | СТРИМ #5 | ВСЁ БЛИЖЕ К ФИНАЛУ",
       "type": "shorts",
@@ -6634,6 +6654,16 @@
       "views": 82,
       "likes": 5,
       "url": "https://www.youtube.com/shorts/w6cahpNqI5U"
+    },
+    {
+      "id": "Otyp_jGJZYw",
+      "title": "Ника Моисеева @nikamoiseeva  - Ищу тебя (кавер) | Из к/ф «31 июня»",
+      "type": "horizontal",
+      "duration_sec": 226,
+      "published_at": "2026-11-04T13:02:17Z",
+      "views": 81,
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=Otyp_jGJZYw"
     },
     {
       "id": "YDth6fAkQvc",
@@ -6646,36 +6676,6 @@
       "url": "https://www.youtube.com/shorts/YDth6fAkQvc"
     },
     {
-      "id": "Otyp_jGJZYw",
-      "title": "Ника Моисеева @nikamoiseeva  - Ищу тебя (кавер) | Из к/ф «31 июня»",
-      "type": "horizontal",
-      "duration_sec": 226,
-      "published_at": "2026-11-04T13:02:17Z",
-      "views": 80,
-      "likes": 7,
-      "url": "https://www.youtube.com/watch?v=Otyp_jGJZYw"
-    },
-    {
-      "id": "DHHIC5Q1fbo",
-      "title": "@nikamoiseeva  «Карандаши» #shorts #twitch",
-      "type": "shorts",
-      "duration_sec": 60,
-      "published_at": "2026-12-12T08:20:22Z",
-      "views": 79,
-      "likes": 15,
-      "url": "https://www.youtube.com/shorts/DHHIC5Q1fbo"
-    },
-    {
-      "id": "Dt0EgrjVnlc",
-      "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
-      "type": "shorts",
-      "duration_sec": 26,
-      "published_at": "2026-12-04T07:15:16Z",
-      "views": 79,
-      "likes": 16,
-      "url": "https://www.youtube.com/shorts/Dt0EgrjVnlc"
-    },
-    {
       "id": "qJQfk7gSZt4",
       "title": "«Когда цвели сады» - Анна Герман | Кавер - Ника Моисеева @nikamoiseeva ",
       "type": "shorts",
@@ -6684,6 +6684,16 @@
       "views": 79,
       "likes": 7,
       "url": "https://www.youtube.com/shorts/qJQfk7gSZt4"
+    },
+    {
+      "id": "CRADCHpKa24",
+      "title": "ВИА Гра - Антигейша | Кавер - Ника Моисеева @nikamoiseeva ",
+      "type": "horizontal",
+      "duration_sec": 212,
+      "published_at": "2026-10-19T05:46:56Z",
+      "views": 76,
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=CRADCHpKa24"
     },
     {
       "id": "lsIkzrSOxF4",
@@ -6714,16 +6724,6 @@
       "views": 74,
       "likes": 4,
       "url": "https://www.youtube.com/watch?v=YnCIMT90u9w"
-    },
-    {
-      "id": "CRADCHpKa24",
-      "title": "ВИА Гра - Антигейша | Кавер - Ника Моисеева @nikamoiseeva ",
-      "type": "horizontal",
-      "duration_sec": 212,
-      "published_at": "2026-10-19T05:46:56Z",
-      "views": 74,
-      "likes": 5,
-      "url": "https://www.youtube.com/watch?v=CRADCHpKa24"
     },
     {
       "id": "ADCSBdmmVIg",
@@ -6846,6 +6846,16 @@
       "url": "https://www.youtube.com/shorts/IygSgrIrY5U"
     },
     {
+      "id": "ShMfDIahYbA",
+      "title": "@nikamoiseeva  «Город которого нет», из сериала «Бандитский Петербург»",
+      "type": "shorts",
+      "duration_sec": 61,
+      "published_at": "2026-12-15T15:40:43Z",
+      "views": 63,
+      "likes": 15,
+      "url": "https://www.youtube.com/shorts/ShMfDIahYbA"
+    },
+    {
       "id": "fz27i2FjIGU",
       "title": "Юрий Шатунов - Не бойся | Кавер - Ника Моисеева @nikamoiseeva ",
       "type": "horizontal",
@@ -6854,16 +6864,6 @@
       "views": 63,
       "likes": 6,
       "url": "https://www.youtube.com/watch?v=fz27i2FjIGU"
-    },
-    {
-      "id": "ShMfDIahYbA",
-      "title": "@nikamoiseeva  «Город которого нет», из сериала «Бандитский Петербург»",
-      "type": "shorts",
-      "duration_sec": 61,
-      "published_at": "2026-12-15T15:40:43Z",
-      "views": 62,
-      "likes": 15,
-      "url": "https://www.youtube.com/shorts/ShMfDIahYbA"
     },
     {
       "id": "8g4Z7aKi88w",
@@ -6906,6 +6906,16 @@
       "url": "https://www.youtube.com/shorts/5SSykXDvemc"
     },
     {
+      "id": "4T2ztQyEeCg",
+      "title": "Confessa на русском 💔",
+      "type": "shorts",
+      "duration_sec": 50,
+      "published_at": "2026-12-17T11:33:18Z",
+      "views": 56,
+      "likes": 13,
+      "url": "https://www.youtube.com/shorts/4T2ztQyEeCg"
+    },
+    {
       "id": "t5KfWl0Dzq8",
       "title": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
       "type": "shorts",
@@ -6924,16 +6934,6 @@
       "views": 55,
       "likes": 10,
       "url": "https://www.youtube.com/shorts/BsFSHr65SQw"
-    },
-    {
-      "id": "4T2ztQyEeCg",
-      "title": "Confessa на русском 💔",
-      "type": "shorts",
-      "duration_sec": 50,
-      "published_at": "2026-12-17T11:33:18Z",
-      "views": 54,
-      "likes": 12,
-      "url": "https://www.youtube.com/shorts/4T2ztQyEeCg"
     },
     {
       "id": "kIbGTs4_WSM",
@@ -6956,6 +6956,16 @@
       "url": "https://www.youtube.com/shorts/RRyfsCKS6Ro"
     },
     {
+      "id": "Q7HBVjm8FUU",
+      "title": "«Окаянная» (авторская)",
+      "type": "shorts",
+      "duration_sec": 36,
+      "published_at": "2026-12-21T07:43:04Z",
+      "views": 52,
+      "likes": 3,
+      "url": "https://www.youtube.com/shorts/Q7HBVjm8FUU"
+    },
+    {
       "id": "__2pnk-yxO4",
       "title": "Лизка сбила мужика ... в Мафии )) #elissa #gaming #вырезка #mafiadefinitiveedition",
       "type": "shorts",
@@ -6971,7 +6981,7 @@
       "type": "shorts",
       "duration_sec": 36,
       "published_at": "2026-12-15T09:27:40Z",
-      "views": 49,
+      "views": 50,
       "likes": 11,
       "url": "https://www.youtube.com/shorts/GPc_TGZQztM"
     },
@@ -7116,12 +7126,22 @@
       "url": "https://www.youtube.com/shorts/lSbpTQgCZnQ"
     },
     {
+      "id": "mhY75Acpdds",
+      "title": "Ника Моисеева - «Окаянная» (авторская) полная версия уже на всех муз-площадках 🎵",
+      "type": "shorts",
+      "duration_sec": 36,
+      "published_at": "2026-12-21T12:12:54Z",
+      "views": 30,
+      "likes": 6,
+      "url": "https://www.youtube.com/shorts/mhY75Acpdds"
+    },
+    {
       "id": "LLedWovV9Dw",
       "title": "@nikamoiseeva  «Окаянная»Слышать на всех площадках https://band.link/dcUeW",
       "type": "shorts",
       "duration_sec": 36,
       "published_at": "2026-12-18T08:58:59Z",
-      "views": 29,
+      "views": 30,
       "likes": 4,
       "url": "https://www.youtube.com/shorts/LLedWovV9Dw"
     },
@@ -7131,8 +7151,8 @@
       "type": "shorts",
       "duration_sec": 26,
       "published_at": "2026-12-09T09:18:50Z",
-      "views": 28,
-      "likes": 5,
+      "views": 29,
+      "likes": 6,
       "url": "https://www.youtube.com/shorts/0ULiY4z3LVM"
     },
     {
@@ -7186,6 +7206,16 @@
       "url": "https://www.youtube.com/shorts/FoRRlDqzyY4"
     },
     {
+      "id": "gbdrgljvJck",
+      "title": "Говорят, сейчас такое уже не слушают. Проверим? Уже на всех муз. площадках #окаянная #попфолк #рек",
+      "type": "shorts",
+      "duration_sec": 36,
+      "published_at": "2026-12-19T08:45:51Z",
+      "views": 23,
+      "likes": 5,
+      "url": "https://www.youtube.com/shorts/gbdrgljvJck"
+    },
+    {
       "id": "-7GqFhhmgC0",
       "title": "Elissa ; Вырезка со стрима ; НЯНЯ САТАНЫ: МЛАДЕНЧИК В ЖЕЛТОМ   THE BABY IN YELLOW",
       "type": "shorts",
@@ -7196,14 +7226,14 @@
       "url": "https://www.youtube.com/shorts/-7GqFhhmgC0"
     },
     {
-      "id": "gbdrgljvJck",
-      "title": "Говорят, сейчас такое уже не слушают. Проверим? Уже на всех муз. площадках #окаянная #попфолк #рек",
-      "type": "shorts",
-      "duration_sec": 36,
-      "published_at": "2026-12-19T08:45:51Z",
+      "id": "WogifZuhibI",
+      "title": "Знаешь ли ты - МакSим | Кавер: Ника Моисеева",
+      "type": "horizontal",
+      "duration_sec": 231,
+      "published_at": "2026-12-21T07:42:56Z",
       "views": 22,
-      "likes": 5,
-      "url": "https://www.youtube.com/shorts/gbdrgljvJck"
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=WogifZuhibI"
     },
     {
       "id": "Ogn_B6FMcF4",
@@ -7211,7 +7241,7 @@
       "type": "shorts",
       "duration_sec": 36,
       "published_at": "2026-12-20T11:24:20Z",
-      "views": 20,
+      "views": 21,
       "likes": 4,
       "url": "https://www.youtube.com/shorts/Ogn_B6FMcF4"
     },
@@ -7226,34 +7256,24 @@
       "url": "https://www.youtube.com/shorts/J7wtaoVgwF0"
     },
     {
-      "id": "Q7HBVjm8FUU",
-      "title": "«Окаянная» (авторская)",
+      "id": "H0jlAvgg6n8",
+      "title": "А вы знали, о чём поётся в этой песне? #переводпесни #ностальгия #музыка #mammamaria #ricchiepoveri",
       "type": "shorts",
-      "duration_sec": 36,
-      "published_at": "2026-12-21T07:43:04Z",
-      "views": 15,
-      "likes": 1,
-      "url": "https://www.youtube.com/shorts/Q7HBVjm8FUU"
+      "duration_sec": 54,
+      "published_at": "2026-12-22T07:25:20Z",
+      "views": 12,
+      "likes": 3,
+      "url": "https://www.youtube.com/shorts/H0jlAvgg6n8"
     },
     {
-      "id": "WogifZuhibI",
-      "title": "Знаешь ли ты - МакSим | Кавер: Ника Моисеева",
-      "type": "horizontal",
-      "duration_sec": 231,
-      "published_at": "2026-12-21T07:42:56Z",
-      "views": 11,
-      "likes": 4,
-      "url": "https://www.youtube.com/watch?v=WogifZuhibI"
-    },
-    {
-      "id": "mhY75Acpdds",
-      "title": "Ника Моисеева - «Окаянная» (авторская) полная версия уже на всех муз-площадках 🎵",
+      "id": "ZfPzssx0mSo",
+      "title": "Ника Моисеева - Окаянная (авторская, уже на всех муз-площадках)",
       "type": "shorts",
       "duration_sec": 36,
-      "published_at": "2026-12-21T12:12:54Z",
-      "views": 5,
+      "published_at": "2026-12-22T06:35:53Z",
+      "views": 6,
       "likes": 2,
-      "url": "https://www.youtube.com/shorts/mhY75Acpdds"
+      "url": "https://www.youtube.com/shorts/ZfPzssx0mSo"
     },
     {
       "id": "eL0ckzX-Ync",
