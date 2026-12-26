@@ -6,8 +6,8 @@
     "platform": "YouTube",
     "channels": 1,
     "videos": 49,
-    "views": 46560,
-    "likes": 823,
+    "views": 46580,
+    "likes": 824,
     "avatar": "https://yt3.ggpht.com/eO2MxcXJSb7C6TXU2I4h7eRCHEEfHqKSBqeIBGQwPAB_fR0jVQY5F3mI8CKx7vzIUDz2Ofrcndg=s800-c-k-c0x00ffffff-no-rj",
     "rank": 1
   },
@@ -17,9 +17,9 @@
     "url": "https://www.youtube.com/@michaelshtibelman640",
     "platform": "YouTube",
     "channels": 1,
-    "videos": 32,
-    "views": 24018,
-    "likes": 544,
+    "videos": 31,
+    "views": 23562,
+    "likes": 525,
     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrD6xtozGaOg0PImEQ864qPbgdF-mm20fqOoQ1rpAKCCAr=s800-c-k-c0x00ffffff-no-rj",
     "rank": 2
   },
@@ -30,22 +30,10 @@
     "platform": "YouTube",
     "channels": 1,
     "videos": 10,
-    "views": 6402,
+    "views": 6403,
     "likes": 95,
     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9GFY0WFbbs4c4KhcHCWxgcigGzg-yjCQ8Y2IiZEyOkCUG7NZOgA6rtYU6RcNPM8W4a4k=s800-c-k-c0x00ffffff-no-rj",
     "rank": 3
-  },
-  {
-    "name": "MSK239",
-    "handle": "@msk239",
-    "url": "https://www.youtube.com/@msk239",
-    "platform": "YouTube",
-    "channels": 1,
-    "videos": 5,
-    "views": 5385,
-    "likes": 164,
-    "avatar": "https://yt3.ggpht.com/dBGf9uv98Qs-pZLz1L_q1W8uAPDZz6VNFqo7G-L5w69W_V0Jlud398RU3ro3LML9ZJiOwlDcew=s800-c-k-c0x00ffffff-no-rj",
-    "rank": 4
   },
   {
     "name": "Галчонок из Балашихи",
@@ -54,9 +42,21 @@
     "platform": "YouTube",
     "channels": 1,
     "videos": 5,
-    "views": 4861,
-    "likes": 80,
+    "views": 4867,
+    "likes": 83,
     "avatar": "https://yt3.ggpht.com/DuOaMmM93xMrf1BZkBJlDkXTa2ikdY5M3kGuVH1CjLWTc4ympyZFpx4JppfRXwcwFpLzTSCBsQ=s800-c-k-c0x00ffffff-no-rj",
+    "rank": 4
+  },
+  {
+    "name": "MSK239",
+    "handle": "@msk239",
+    "url": "https://www.youtube.com/@msk239",
+    "platform": "YouTube",
+    "channels": 1,
+    "videos": 4,
+    "views": 4263,
+    "likes": 130,
+    "avatar": "https://yt3.ggpht.com/dBGf9uv98Qs-pZLz1L_q1W8uAPDZz6VNFqo7G-L5w69W_V0Jlud398RU3ro3LML9ZJiOwlDcew=s800-c-k-c0x00ffffff-no-rj",
     "rank": 5
   },
   {
