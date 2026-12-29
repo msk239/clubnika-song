@@ -1,7 +1,7 @@
 {
-  "sslCount": 735,
-  "sheetCount": 735,
-  "totalUnique": 735,
+  "sslCount": 737,
+  "sheetCount": 737,
+  "totalUnique": 737,
   "songs": [
     {
       "title": "Босая",
@@ -2657,6 +2657,13 @@
       "inSheet": true
     },
     {
+      "title": "Стоп музыка",
+      "artist": "Ислам Мальсуйгенов, Зульфия Чотчаева",
+      "timesPlayed": 0,
+      "inSsl": true,
+      "inSheet": true
+    },
+    {
       "title": "Любо, братцы, любо",
       "artist": "Казачья",
       "timesPlayed": 0,
@@ -4507,6 +4514,13 @@
     {
       "title": "Твой звонок",
       "artist": "Сектор Газа",
+      "timesPlayed": 0,
+      "inSsl": true,
+      "inSheet": true
+    },
+    {
+      "title": "Прости меня",
+      "artist": "Сергей Лазарев, Дима Билан",
       "timesPlayed": 0,
       "inSsl": true,
       "inSheet": true
